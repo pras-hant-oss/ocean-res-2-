@@ -1,0 +1,1486 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="The Ocean - Authentic Chinese Takeaway in Uphall, Broxburn. Fresh ingredients, traditional recipes, fast delivery. Order online or call 01506 856056.">
+<meta name="keywords" content="Chinese Takeaway Uphall, Chinese Food Broxburn, Takeaway EH52, Chinese Delivery West Lothian, Chinese Restaurant Uphall, Best Chinese Takeaway Near Me">
+<meta name="author" content="The Ocean Chinese Takeaway">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="The Ocean | Authentic Chinese Takeaway - Uphall, Broxburn">
+<meta property="og:description" content="Fresh Chinese food made to order. Delivery & collection available. Rated 4.4/5 on Google.">
+<meta property="og:type" content="restaurant">
+<meta property="og:url" content="https://theocean-takeaway.co.uk">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The Ocean | Chinese Takeaway Uphall, Broxburn">
+<meta name="twitter:description" content="Fresh Chinese food, fast delivery. Order online or call 01506 856056.">
+<title>The Ocean | Authentic Chinese Takeaway - Uphall, Broxburn, EH52</title>
+<link rel="canonical" href="https://theocean-takeaway.co.uk">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=Noto+Serif+SC:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+--deep-red: #8B1A1A;
+--deep-red-dark: #6B1414;
+--deep-red-light: #B52E2E;
+--gold: #C9A84C;
+--gold-light: #E0C070;
+--gold-dark: #A88B3A;
+--black: #0A0A0A;
+--black-soft: #141414;
+--black-elevated: #1E1E1E;
+--white: #FFFFFF;
+--warm-grey-50: #FAFAF8;
+--warm-grey-100: #F5F5F0;
+--warm-grey-200: #E8E8E0;
+--warm-grey-300: #D4D4C8;
+--warm-grey-400: #A8A898;
+--warm-grey-500: #7A7A6E;
+--warm-grey-600: #5A5A52;
+--warm-grey-700: #3A3A36;
+--warm-grey-800: #2A2A26;
+--warm-grey-900: #1A1A18;
+--font-display: 'Playfair Display', Georgia, serif;
+--font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+--font-chinese: 'Noto Serif SC', serif;
+--shadow-sm: 0 1px 2px rgba(0,0,0,0.05);
+--shadow-md: 0 4px 12px rgba(0,0,0,0.08);
+--shadow-lg: 0 8px 30px rgba(0,0,0,0.12);
+--shadow-xl: 0 20px 60px rgba(0,0,0,0.15);
+--shadow-gold: 0 4px 20px rgba(201,168,76,0.2);
+--radius-sm: 8px;
+--radius-md: 12px;
+--radius-lg: 16px;
+--radius-xl: 24px;
+--radius-full: 9999px;
+--transition-fast: 0.15s ease;
+--transition-base: 0.3s ease;
+--transition-slow: 0.5s ease;
+--container-max: 1280px;
+--container-padding: clamp(1rem, 5vw, 3rem);
+}
+[data-theme="dark"] {
+--bg-primary: var(--black);
+--bg-secondary: var(--black-soft);
+--bg-tertiary: var(--black-elevated);
+--text-primary: var(--white);
+--text-secondary: var(--warm-grey-300);
+--text-muted: var(--warm-grey-500);
+--border-color: rgba(255,255,255,0.08);
+}
+[data-theme="light"] {
+--bg-primary: var(--white);
+--bg-secondary: var(--warm-grey-50);
+--bg-tertiary: var(--warm-grey-100);
+--text-primary: var(--black);
+--text-secondary: var(--warm-grey-700);
+--text-muted: var(--warm-grey-500);
+--border-color: rgba(0,0,0,0.06);
+}
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; font-size: 16px; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+body { font-family: var(--font-body); background: var(--bg-primary); color: var(--text-primary); line-height: 1.6; overflow-x: hidden; transition: background var(--transition-base), color var(--transition-base); }
+img { max-width: 100%; height: auto; display: block; }
+a { text-decoration: none; color: inherit; transition: color var(--transition-fast); }
+button { font-family: inherit; cursor: pointer; border: none; background: none; }
+ul, ol { list-style: none; }
+
+/* Loading */
+.loading-screen { position: fixed; inset: 0; background: var(--black); z-index: 9999; display: flex; flex-direction: column; align-items: center; justify-content: center; transition: opacity 0.6s ease, visibility 0.6s ease; }
+.loading-screen.hidden { opacity: 0; visibility: hidden; pointer-events: none; }
+.loading-logo { font-family: var(--font-display); font-size: 3rem; font-weight: 700; color: var(--gold); letter-spacing: 0.15em; margin-bottom: 1rem; opacity: 0; animation: fadeInUp 0.8s ease forwards 0.2s; }
+.loading-subtitle { font-family: var(--font-chinese); font-size: 1.2rem; color: var(--warm-grey-400); opacity: 0; animation: fadeInUp 0.8s ease forwards 0.4s; }
+.loading-bar { width: 200px; height: 2px; background: rgba(255,255,255,0.1); margin-top: 2rem; border-radius: var(--radius-full); overflow: hidden; opacity: 0; animation: fadeInUp 0.8s ease forwards 0.6s; }
+.loading-bar-fill { height: 100%; background: var(--gold); border-radius: var(--radius-full); animation: loadingProgress 1.5s ease forwards 0.8s; transform-origin: left; transform: scaleX(0); }
+@keyframes loadingProgress { 0% { transform: scaleX(0); } 50% { transform: scaleX(0.7); } 100% { transform: scaleX(1); } }
+@keyframes fadeInUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+
+/* Utilities */
+.container { width: 100%; max-width: var(--container-max); margin: 0 auto; padding: 0 var(--container-padding); }
+.section { padding: clamp(4rem, 8vw, 7rem) 0; }
+.section-header { text-align: center; margin-bottom: clamp(2.5rem, 5vw, 4rem); }
+.section-label { display: inline-flex; align-items: center; gap: 0.5rem; font-size: 0.75rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.2em; color: var(--gold); margin-bottom: 1rem; }
+.section-label::before, .section-label::after { content: ''; width: 24px; height: 1px; background: var(--gold); opacity: 0.5; }
+.section-title { font-family: var(--font-display); font-size: clamp(2rem, 4vw, 3rem); font-weight: 700; line-height: 1.2; color: var(--text-primary); margin-bottom: 0.75rem; }
+.section-subtitle { font-size: clamp(1rem, 2vw, 1.15rem); color: var(--text-muted); max-width: 600px; margin: 0 auto; }
+
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; padding: 0.875rem 2rem; font-size: 0.9375rem; font-weight: 600; border-radius: var(--radius-full); transition: all var(--transition-base); position: relative; overflow: hidden; }
+.btn-primary { background: var(--deep-red); color: var(--white); box-shadow: 0 4px 16px rgba(139,26,26,0.3); }
+.btn-primary:hover { background: var(--deep-red-dark); transform: translateY(-2px); box-shadow: 0 8px 24px rgba(139,26,26,0.4); }
+.btn-secondary { background: transparent; color: var(--text-primary); border: 1.5px solid var(--border-color); }
+.btn-secondary:hover { border-color: var(--gold); color: var(--gold); transform: translateY(-2px); }
+.btn-gold { background: var(--gold); color: var(--black); box-shadow: var(--shadow-gold); }
+.btn-gold:hover { background: var(--gold-light); transform: translateY(-2px); box-shadow: 0 8px 24px rgba(201,168,76,0.3); }
+.btn-lg { padding: 1rem 2.5rem; font-size: 1rem; }
+
+/* Navigation */
+.nav { position: fixed; top: 0; left: 0; right: 0; z-index: 1000; padding: 1rem 0; transition: all var(--transition-base); }
+.nav.scrolled { background: rgba(10,10,10,0.92); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); padding: 0.75rem 0; box-shadow: 0 2px 20px rgba(0,0,0,0.15); }
+.nav-inner { display: flex; align-items: center; justify-content: space-between; }
+.nav-logo { display: flex; align-items: center; gap: 0.75rem; }
+.nav-logo-icon { width: 42px; height: 42px; background: var(--deep-red); border-radius: var(--radius-md); display: flex; align-items: center; justify-content: center; font-size: 1.25rem; }
+.nav-logo-text { font-family: var(--font-display); font-size: 1.5rem; font-weight: 700; color: var(--white); letter-spacing: 0.05em; }
+.nav-logo-sub { font-family: var(--font-chinese); font-size: 0.7rem; color: var(--gold); letter-spacing: 0.15em; }
+.nav-links { display: flex; align-items: center; gap: 0.25rem; }
+.nav-link { padding: 0.5rem 1rem; font-size: 0.875rem; font-weight: 500; color: rgba(255,255,255,0.8); border-radius: var(--radius-full); transition: all var(--transition-fast); }
+.nav-link:hover, .nav-link.active { color: var(--white); background: rgba(255,255,255,0.08); }
+.nav-actions { display: flex; align-items: center; gap: 0.75rem; }
+.nav-btn { padding: 0.625rem 1.25rem; font-size: 0.875rem; font-weight: 600; border-radius: var(--radius-full); transition: all var(--transition-fast); }
+.nav-btn-phone { background: var(--deep-red); color: var(--white); }
+.nav-btn-phone:hover { background: var(--deep-red-light); }
+.nav-btn-order { background: var(--gold); color: var(--black); }
+.nav-btn-order:hover { background: var(--gold-light); }
+.theme-toggle { width: 40px; height: 40px; border-radius: var(--radius-full); background: rgba(255,255,255,0.08); color: var(--white); display: flex; align-items: center; justify-content: center; font-size: 1.1rem; transition: all var(--transition-fast); }
+.theme-toggle:hover { background: rgba(255,255,255,0.15); }
+
+.mobile-menu-btn { display: none; width: 40px; height: 40px; border-radius: var(--radius-md); background: rgba(255,255,255,0.08); color: var(--white); flex-direction: column; align-items: center; justify-content: center; gap: 5px; }
+.mobile-menu-btn span { display: block; width: 20px; height: 2px; background: currentColor; border-radius: 2px; transition: all 0.3s ease; }
+.mobile-menu-btn.active span:nth-child(1) { transform: rotate(45deg) translate(5px, 5px); }
+.mobile-menu-btn.active span:nth-child(2) { opacity: 0; }
+.mobile-menu-btn.active span:nth-child(3) { transform: rotate(-45deg) translate(5px, -5px); }
+
+.mobile-nav { position: fixed; top: 0; right: -100%; width: 100%; max-width: 360px; height: 100vh; background: var(--black-soft); z-index: 1001; padding: 5rem 2rem 2rem; transition: right 0.4s ease; overflow-y: auto; }
+.mobile-nav.open { right: 0; }
+.mobile-nav-overlay { position: fixed; inset: 0; background: rgba(0,0,0,0.6); z-index: 1000; opacity: 0; visibility: hidden; transition: all 0.3s ease; }
+.mobile-nav-overlay.open { opacity: 1; visibility: visible; }
+.mobile-nav-link { display: block; padding: 1rem 0; font-size: 1.125rem; font-weight: 500; color: var(--white); border-bottom: 1px solid rgba(255,255,255,0.06); }
+.mobile-nav-link:hover { color: var(--gold); }
+.mobile-nav-actions { margin-top: 2rem; display: flex; flex-direction: column; gap: 0.75rem; }
+.mobile-nav-btn { width: 100%; padding: 1rem; font-size: 1rem; font-weight: 600; border-radius: var(--radius-md); text-align: center; }
+
+/* Hero */
+.hero { position: relative; min-height: 100vh; display: flex; align-items: center; justify-content: center; overflow: hidden; background: var(--black); }
+.hero-bg { position: absolute; inset: 0; background: radial-gradient(ellipse at 20% 50%, rgba(139,26,26,0.15) 0%, transparent 50%), radial-gradient(ellipse at 80% 20%, rgba(201,168,76,0.08) 0%, transparent 40%), linear-gradient(180deg, rgba(10,10,10,0.3) 0%, rgba(10,10,10,0.7) 100%); z-index: 1; }
+.hero-pattern { position: absolute; inset: 0; opacity: 0.03; background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='1'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E"); z-index: 1; }
+.hero-content { position: relative; z-index: 2; text-align: center; max-width: 800px; padding: 8rem var(--container-padding) 4rem; }
+.hero-badge { display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.5rem 1rem; background: rgba(201,168,76,0.12); border: 1px solid rgba(201,168,76,0.2); border-radius: var(--radius-full); font-size: 0.8rem; font-weight: 600; color: var(--gold); margin-bottom: 1.5rem; backdrop-filter: blur(10px); }
+.hero-badge .stars { color: var(--gold); letter-spacing: 0.1em; }
+.hero-title { font-family: var(--font-display); font-size: clamp(2.5rem, 6vw, 4.5rem); font-weight: 700; line-height: 1.1; color: var(--white); margin-bottom: 1.25rem; }
+.hero-title-accent { color: var(--gold); position: relative; }
+.hero-subtitle { font-size: clamp(1rem, 2vw, 1.25rem); color: rgba(255,255,255,0.7); max-width: 560px; margin: 0 auto 2.5rem; line-height: 1.7; }
+.hero-cta { display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center; margin-bottom: 3rem; }
+.hero-features { display: flex; flex-wrap: wrap; justify-content: center; gap: 2rem; }
+.hero-feature { display: flex; align-items: center; gap: 0.5rem; font-size: 0.875rem; color: rgba(255,255,255,0.6); }
+.hero-feature-icon { width: 32px; height: 32px; background: rgba(255,255,255,0.06); border-radius: var(--radius-md); display: flex; align-items: center; justify-content: center; font-size: 1rem; }
+.hero-scroll { position: absolute; bottom: 2rem; left: 50%; transform: translateX(-50%); z-index: 2; display: flex; flex-direction: column; align-items: center; gap: 0.5rem; color: rgba(255,255,255,0.4); font-size: 0.75rem; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; animation: bounce 2s infinite; }
+@keyframes bounce { 0%, 20%, 50%, 80%, 100% { transform: translateX(-50%) translateY(0); } 40% { transform: translateX(-50%) translateY(-10px); } 60% { transform: translateX(-50%) translateY(-5px); } }
+
+/* Featured */
+.featured { background: var(--bg-secondary); }
+.featured-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; }
+.featured-card { position: relative; background: var(--bg-primary); border-radius: var(--radius-xl); overflow: hidden; box-shadow: var(--shadow-md); transition: all var(--transition-base); border: 1px solid var(--border-color); }
+.featured-card:hover { transform: translateY(-8px); box-shadow: var(--shadow-xl); }
+.featured-card-img { position: relative; aspect-ratio: 4/3; overflow: hidden; }
+.featured-card-img img { width: 100%; height: 100%; object-fit: cover; transition: transform var(--transition-slow); }
+.featured-card:hover .featured-card-img img { transform: scale(1.08); }
+.featured-card-badge { position: absolute; top: 1rem; left: 1rem; padding: 0.375rem 0.875rem; background: var(--deep-red); color: var(--white); font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; border-radius: var(--radius-full); }
+.featured-card-badge.chef { background: var(--gold); color: var(--black); }
+.featured-card-content { padding: 1.5rem; }
+.featured-card-title { font-family: var(--font-display); font-size: 1.15rem; font-weight: 600; margin-bottom: 0.375rem; }
+.featured-card-desc { font-size: 0.85rem; color: var(--text-muted); margin-bottom: 1rem; line-height: 1.5; }
+.featured-card-footer { display: flex; align-items: center; justify-content: space-between; }
+.featured-card-price { font-family: var(--font-display); font-size: 1.25rem; font-weight: 700; color: var(--deep-red); }
+.featured-card-spice { display: flex; gap: 0.125rem; font-size: 0.875rem; }
+.featured-card-spice .chilli { color: var(--deep-red); }
+.featured-card-spice .chilli.inactive { opacity: 0.2; }
+
+/* Popular */
+.popular { background: var(--bg-primary); }
+.popular-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.5rem; }
+.popular-card { display: flex; gap: 1rem; padding: 1rem; background: var(--bg-secondary); border-radius: var(--radius-lg); border: 1px solid var(--border-color); transition: all var(--transition-base); cursor: pointer; }
+.popular-card:hover { background: var(--bg-tertiary); transform: translateX(4px); }
+.popular-card-img { width: 80px; height: 80px; border-radius: var(--radius-md); overflow: hidden; flex-shrink: 0; }
+.popular-card-img img { width: 100%; height: 100%; object-fit: cover; }
+.popular-card-info { flex: 1; min-width: 0; }
+.popular-card-title { font-weight: 600; font-size: 0.9375rem; margin-bottom: 0.25rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.popular-card-desc { font-size: 0.8rem; color: var(--text-muted); margin-bottom: 0.5rem; line-height: 1.4; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.popular-card-footer { display: flex; align-items: center; justify-content: space-between; }
+.popular-card-price { font-weight: 700; color: var(--deep-red); }
+.popular-card-rating { display: flex; align-items: center; gap: 0.25rem; font-size: 0.8rem; color: var(--gold); }
+
+/* Why Choose */
+.why-choose { background: linear-gradient(135deg, var(--black-soft) 0%, var(--black-elevated) 100%); color: var(--white); }
+.why-choose .section-title, .why-choose .section-subtitle { color: var(--white); }
+.why-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.5rem; }
+.why-card { padding: 2rem; background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.06); border-radius: var(--radius-xl); transition: all var(--transition-base); }
+.why-card:hover { background: rgba(255,255,255,0.05); border-color: rgba(201,168,76,0.2); transform: translateY(-4px); }
+.why-icon { width: 56px; height: 56px; background: rgba(201,168,76,0.1); border: 1px solid rgba(201,168,76,0.2); border-radius: var(--radius-lg); display: flex; align-items: center; justify-content: center; font-size: 1.5rem; margin-bottom: 1.25rem; transition: all var(--transition-base); }
+.why-card:hover .why-icon { background: rgba(201,168,76,0.2); transform: scale(1.05); }
+.why-title { font-family: var(--font-display); font-size: 1.15rem; font-weight: 600; margin-bottom: 0.5rem; }
+.why-text { font-size: 0.9rem; color: rgba(255,255,255,0.6); line-height: 1.6; }
+
+/* Reviews */
+.reviews { background: var(--bg-secondary); }
+.reviews-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 2rem; margin-bottom: 3rem; padding: 2rem; background: var(--bg-primary); border-radius: var(--radius-xl); border: 1px solid var(--border-color); }
+.reviews-rating { text-align: center; }
+.reviews-rating-score { font-family: var(--font-display); font-size: 3.5rem; font-weight: 700; color: var(--gold); line-height: 1; }
+.reviews-rating-stars { font-size: 1.25rem; color: var(--gold); margin: 0.5rem 0; }
+.reviews-rating-count { font-size: 0.875rem; color: var(--text-muted); }
+.reviews-divider { width: 1px; height: 80px; background: var(--border-color); }
+.reviews-summary { display: flex; flex-direction: column; gap: 0.5rem; }
+.reviews-bar { display: flex; align-items: center; gap: 0.75rem; font-size: 0.8rem; }
+.reviews-bar-label { width: 40px; text-align: right; color: var(--text-muted); }
+.reviews-bar-track { width: 160px; height: 6px; background: var(--bg-tertiary); border-radius: var(--radius-full); overflow: hidden; }
+.reviews-bar-fill { height: 100%; background: var(--gold); border-radius: var(--radius-full); }
+.reviews-bar-count { color: var(--text-muted); min-width: 30px; }
+.reviews-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 1.5rem; }
+.review-card { padding: 1.5rem; background: var(--bg-primary); border-radius: var(--radius-xl); border: 1px solid var(--border-color); transition: all var(--transition-base); }
+.review-card:hover { box-shadow: var(--shadow-lg); transform: translateY(-4px); }
+.review-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 1rem; }
+.review-author { display: flex; align-items: center; gap: 0.75rem; }
+.review-avatar { width: 44px; height: 44px; border-radius: var(--radius-full); background: var(--deep-red); display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 1rem; color: var(--white); }
+.review-name { font-weight: 600; font-size: 0.9375rem; }
+.review-badge { display: inline-flex; align-items: center; gap: 0.25rem; padding: 0.25rem 0.5rem; background: rgba(34,197,94,0.1); color: #22c55e; font-size: 0.7rem; font-weight: 600; border-radius: var(--radius-full); margin-top: 0.25rem; }
+.review-stars { color: var(--gold); font-size: 0.875rem; }
+.review-text { font-size: 0.9rem; color: var(--text-secondary); line-height: 1.7; font-style: italic; }
+.review-date { font-size: 0.75rem; color: var(--text-muted); margin-top: 1rem; }
+
+/* Offers */
+.offers { background: var(--bg-primary); }
+.offers-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem; }
+.offer-card { position: relative; padding: 2rem; border-radius: var(--radius-xl); overflow: hidden; transition: all var(--transition-base); }
+.offer-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-xl); }
+.offer-card.family { background: linear-gradient(135deg, rgba(139,26,26,0.1) 0%, rgba(139,26,26,0.05) 100%); border: 1px solid rgba(139,26,26,0.15); }
+.offer-card.weekend { background: linear-gradient(135deg, rgba(201,168,76,0.12) 0%, rgba(201,168,76,0.05) 100%); border: 1px solid rgba(201,168,76,0.2); }
+.offer-card.combo { background: linear-gradient(135deg, rgba(10,10,10,0.05) 0%, rgba(10,10,10,0.02) 100%); border: 1px solid var(--border-color); }
+.offer-tag { display: inline-block; padding: 0.375rem 0.875rem; font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; border-radius: var(--radius-full); margin-bottom: 1rem; }
+.offer-card.family .offer-tag { background: var(--deep-red); color: var(--white); }
+.offer-card.weekend .offer-tag { background: var(--gold); color: var(--black); }
+.offer-card.combo .offer-tag { background: var(--black); color: var(--white); }
+.offer-title { font-family: var(--font-display); font-size: 1.5rem; font-weight: 700; margin-bottom: 0.5rem; }
+.offer-desc { font-size: 0.9rem; color: var(--text-muted); margin-bottom: 1.5rem; line-height: 1.6; }
+.offer-price { font-family: var(--font-display); font-size: 2rem; font-weight: 700; color: var(--deep-red); margin-bottom: 1rem; }
+.offer-card.weekend .offer-price { color: var(--gold-dark); }
+.offer-features { list-style: none; margin-bottom: 1.5rem; }
+.offer-features li { display: flex; align-items: center; gap: 0.5rem; padding: 0.375rem 0; font-size: 0.875rem; color: var(--text-secondary); }
+.offer-features li::before { content: '✓'; color: var(--gold); font-weight: 700; }
+
+/* About */
+.about-content { background: var(--bg-primary); }
+.about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; }
+.about-image { position: relative; border-radius: var(--radius-xl); overflow: hidden; box-shadow: var(--shadow-xl); }
+.about-image img { width: 100%; aspect-ratio: 4/3; object-fit: cover; }
+.about-image::after { content: ''; position: absolute; inset: 0; border: 1px solid rgba(201,168,76,0.2); border-radius: var(--radius-xl); pointer-events: none; }
+.about-text h3 { font-family: var(--font-display); font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; }
+.about-text p { font-size: 1rem; color: var(--text-secondary); line-height: 1.8; margin-bottom: 1.25rem; }
+.about-values { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; margin-top: 2rem; }
+.about-value { display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: var(--bg-secondary); border-radius: var(--radius-lg); border: 1px solid var(--border-color); }
+.about-value-icon { width: 40px; height: 40px; background: rgba(139,26,26,0.08); border-radius: var(--radius-md); display: flex; align-items: center; justify-content: center; font-size: 1.1rem; flex-shrink: 0; }
+.about-value-text { font-weight: 600; font-size: 0.875rem; }
+
+/* Menu */
+.menu-hero { background: linear-gradient(135deg, var(--black) 0%, var(--black-soft) 100%); padding: 10rem 0 4rem; text-align: center; color: var(--white); }
+.menu-hero-title { font-family: var(--font-display); font-size: clamp(2rem, 4vw, 3rem); font-weight: 700; margin-bottom: 0.75rem; }
+.menu-hero-subtitle { font-size: 1rem; color: rgba(255,255,255,0.6); max-width: 500px; margin: 0 auto 2rem; }
+.menu-search { max-width: 500px; margin: 0 auto; position: relative; }
+.menu-search-input { width: 100%; padding: 1rem 1.25rem 1rem 3rem; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.1); border-radius: var(--radius-full); color: var(--white); font-size: 0.9375rem; outline: none; transition: all var(--transition-fast); }
+.menu-search-input:focus { border-color: var(--gold); background: rgba(255,255,255,0.12); }
+.menu-search-input::placeholder { color: rgba(255,255,255,0.4); }
+.menu-search-icon { position: absolute; left: 1rem; top: 50%; transform: translateY(-50%); color: rgba(255,255,255,0.4); font-size: 1.1rem; }
+.menu-categories { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem; margin-top: 1.5rem; padding: 0 1rem; }
+.menu-category-btn { padding: 0.5rem 1rem; font-size: 0.8rem; font-weight: 500; border-radius: var(--radius-full); background: rgba(255,255,255,0.06); color: rgba(255,255,255,0.7); border: 1px solid rgba(255,255,255,0.08); transition: all var(--transition-fast); white-space: nowrap; }
+.menu-category-btn:hover, .menu-category-btn.active { background: var(--deep-red); color: var(--white); border-color: var(--deep-red); }
+.menu-section { background: var(--bg-primary); padding: 3rem 0; }
+.menu-section:nth-child(even) { background: var(--bg-secondary); }
+.menu-category-title { font-family: var(--font-display); font-size: 1.75rem; font-weight: 700; margin-bottom: 2rem; display: flex; align-items: center; gap: 0.75rem; }
+.menu-category-title::after { content: ''; flex: 1; height: 1px; background: var(--border-color); }
+.menu-items { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 1.25rem; }
+.menu-item { display: flex; gap: 1rem; padding: 1rem; background: var(--bg-primary); border-radius: var(--radius-lg); border: 1px solid var(--border-color); transition: all var(--transition-base); cursor: pointer; }
+.menu-section:nth-child(even) .menu-item { background: var(--bg-secondary); }
+.menu-item:hover { box-shadow: var(--shadow-md); transform: translateY(-2px); border-color: rgba(201,168,76,0.2); }
+.menu-item-img { width: 80px; height: 80px; border-radius: var(--radius-md); overflow: hidden; flex-shrink: 0; }
+.menu-item-img img { width: 100%; height: 100%; object-fit: cover; }
+.menu-item-info { flex: 1; min-width: 0; }
+.menu-item-header { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; margin-bottom: 0.375rem; }
+.menu-item-name { font-weight: 600; font-size: 0.9375rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.menu-item-price { font-family: var(--font-display); font-weight: 700; color: var(--deep-red); font-size: 1rem; flex-shrink: 0; }
+.menu-item-desc { font-size: 0.8rem; color: var(--text-muted); line-height: 1.5; margin-bottom: 0.5rem; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.menu-item-tags { display: flex; gap: 0.375rem; flex-wrap: wrap; }
+.menu-item-tag { padding: 0.2rem 0.5rem; font-size: 0.65rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.03em; border-radius: var(--radius-full); }
+.menu-item-tag.popular { background: rgba(139,26,26,0.1); color: var(--deep-red); }
+.menu-item-tag.chef { background: rgba(201,168,76,0.15); color: var(--gold-dark); }
+.menu-item-tag.spicy { background: rgba(239,68,68,0.1); color: #ef4444; }
+
+/* Delivery */
+.delivery { background: var(--bg-secondary); }
+.delivery-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: start; }
+.delivery-info { display: flex; flex-direction: column; gap: 1.5rem; }
+.delivery-card { padding: 1.5rem; background: var(--bg-primary); border-radius: var(--radius-xl); border: 1px solid var(--border-color); transition: all var(--transition-base); }
+.delivery-card:hover { box-shadow: var(--shadow-md); }
+.delivery-card-header { display: flex; align-items: center; gap: 0.75rem; margin-bottom: 0.75rem; }
+.delivery-card-icon { width: 40px; height: 40px; background: rgba(139,26,26,0.08); border-radius: var(--radius-md); display: flex; align-items: center; justify-content: center; font-size: 1.1rem; }
+.delivery-card-title { font-weight: 600; font-size: 1rem; }
+.delivery-card-text { font-size: 0.9rem; color: var(--text-muted); line-height: 1.6; }
+.delivery-map { position: relative; border-radius: var(--radius-xl); overflow: hidden; box-shadow: var(--shadow-lg); border: 1px solid var(--border-color); }
+.delivery-map iframe { width: 100%; height: 100%; min-height: 450px; border: none; filter: grayscale(0.3) contrast(1.1); }
+.delivery-areas { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.75rem; }
+.delivery-area-tag { padding: 0.375rem 0.875rem; background: var(--bg-tertiary); border-radius: var(--radius-full); font-size: 0.8rem; font-weight: 500; color: var(--text-secondary); border: 1px solid var(--border-color); }
+
+/* Hours */
+.hours { background: var(--bg-primary); }
+.hours-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; max-width: 800px; margin: 0 auto; }
+.hours-card { padding: 1.25rem; background: var(--bg-secondary); border-radius: var(--radius-lg); border: 1px solid var(--border-color); text-align: center; transition: all var(--transition-base); }
+.hours-card:hover { border-color: var(--gold); transform: translateY(-2px); }
+.hours-card.today { background: rgba(201,168,76,0.08); border-color: rgba(201,168,76,0.3); }
+.hours-day { font-weight: 600; font-size: 0.9375rem; margin-bottom: 0.375rem; }
+.hours-time { font-size: 0.875rem; color: var(--text-muted); }
+.hours-status { display: inline-block; margin-top: 0.5rem; padding: 0.25rem 0.625rem; font-size: 0.7rem; font-weight: 700; text-transform: uppercase; border-radius: var(--radius-full); }
+.hours-status.open { background: rgba(34,197,94,0.1); color: #22c55e; }
+.hours-status.closed { background: rgba(239,68,68,0.1); color: #ef4444; }
+
+/* Contact */
+.contact-content { background: var(--bg-primary); }
+.contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; }
+.contact-info { display: flex; flex-direction: column; gap: 1.5rem; }
+.contact-card { padding: 1.5rem; background: var(--bg-secondary); border-radius: var(--radius-xl); border: 1px solid var(--border-color); transition: all var(--transition-base); }
+.contact-card:hover { box-shadow: var(--shadow-md); border-color: rgba(201,168,76,0.2); }
+.contact-card-header { display: flex; align-items: center; gap: 0.75rem; margin-bottom: 0.75rem; }
+.contact-card-icon { width: 44px; height: 44px; background: rgba(139,26,26,0.08); border-radius: var(--radius-md); display: flex; align-items: center; justify-content: center; font-size: 1.2rem; }
+.contact-card-title { font-weight: 600; font-size: 1rem; }
+.contact-card-text { font-size: 0.9rem; color: var(--text-muted); line-height: 1.6; }
+.contact-form { padding: 2rem; background: var(--bg-secondary); border-radius: var(--radius-xl); border: 1px solid var(--border-color); }
+.form-group { margin-bottom: 1.25rem; }
+.form-label { display: block; font-size: 0.875rem; font-weight: 500; margin-bottom: 0.5rem; }
+.form-input, .form-textarea { width: 100%; padding: 0.875rem 1rem; background: var(--bg-primary); border: 1px solid var(--border-color); border-radius: var(--radius-md); font-size: 0.9375rem; color: var(--text-primary); outline: none; transition: all var(--transition-fast); }
+.form-input:focus, .form-textarea:focus { border-color: var(--gold); box-shadow: 0 0 0 3px rgba(201,168,76,0.1); }
+.form-textarea { min-height: 120px; resize: vertical; }
+.form-submit { width: 100%; padding: 1rem; background: var(--deep-red); color: var(--white); font-size: 1rem; font-weight: 600; border-radius: var(--radius-full); transition: all var(--transition-base); }
+.form-submit:hover { background: var(--deep-red-dark); transform: translateY(-2px); }
+
+/* Newsletter */
+.newsletter { background: linear-gradient(135deg, var(--deep-red) 0%, var(--deep-red-dark) 100%); color: var(--white); position: relative; overflow: hidden; }
+.newsletter::before { content: ''; position: absolute; inset: 0; background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E"); }
+.newsletter-inner { position: relative; z-index: 1; text-align: center; max-width: 600px; margin: 0 auto; }
+.newsletter-title { font-family: var(--font-display); font-size: clamp(1.75rem, 3vw, 2.5rem); font-weight: 700; margin-bottom: 0.75rem; }
+.newsletter-text { font-size: 1rem; opacity: 0.8; margin-bottom: 2rem; }
+.newsletter-form { display: flex; gap: 0.75rem; max-width: 480px; margin: 0 auto; }
+.newsletter-input { flex: 1; padding: 0.875rem 1.25rem; border: 1px solid rgba(255,255,255,0.2); border-radius: var(--radius-full); background: rgba(255,255,255,0.1); color: var(--white); font-size: 0.9375rem; outline: none; transition: all var(--transition-fast); }
+.newsletter-input::placeholder { color: rgba(255,255,255,0.5); }
+.newsletter-input:focus { border-color: var(--gold); background: rgba(255,255,255,0.15); }
+.newsletter-btn { padding: 0.875rem 1.75rem; background: var(--gold); color: var(--black); font-weight: 600; border-radius: var(--radius-full); transition: all var(--transition-fast); white-space: nowrap; }
+.newsletter-btn:hover { background: var(--gold-light); transform: translateY(-2px); }
+
+/* Footer */
+.footer { background: var(--black); color: rgba(255,255,255,0.7); padding: 4rem 0 0; }
+.footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1.5fr; gap: 3rem; margin-bottom: 3rem; }
+.footer-brand { max-width: 300px; }
+.footer-logo { font-family: var(--font-display); font-size: 1.75rem; font-weight: 700; color: var(--white); margin-bottom: 0.5rem; }
+.footer-tagline { font-size: 0.875rem; color: rgba(255,255,255,0.5); margin-bottom: 1.5rem; }
+.footer-social { display: flex; gap: 0.75rem; }
+.footer-social-link { width: 40px; height: 40px; background: rgba(255,255,255,0.06); border-radius: var(--radius-full); display: flex; align-items: center; justify-content: center; font-size: 1rem; color: rgba(255,255,255,0.6); transition: all var(--transition-fast); }
+.footer-social-link:hover { background: var(--deep-red); color: var(--white); transform: translateY(-2px); }
+.footer-heading { font-family: var(--font-display); font-size: 1rem; font-weight: 600; color: var(--white); margin-bottom: 1.25rem; }
+.footer-links { display: flex; flex-direction: column; gap: 0.625rem; }
+.footer-link { font-size: 0.875rem; color: rgba(255,255,255,0.5); transition: color var(--transition-fast); }
+.footer-link:hover { color: var(--gold); }
+.footer-contact-item { display: flex; align-items: flex-start; gap: 0.75rem; margin-bottom: 1rem; font-size: 0.875rem; }
+.footer-contact-icon { width: 36px; height: 36px; background: rgba(255,255,255,0.06); border-radius: var(--radius-md); display: flex; align-items: center; justify-content: center; flex-shrink: 0; font-size: 0.9rem; }
+.footer-contact-text strong { display: block; color: var(--white); margin-bottom: 0.125rem; }
+.footer-bottom { border-top: 1px solid rgba(255,255,255,0.06); padding: 1.5rem 0; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; font-size: 0.8rem; color: rgba(255,255,255,0.4); }
+.footer-bottom-links { display: flex; gap: 1.5rem; }
+.footer-bottom-link { color: rgba(255,255,255,0.4); transition: color var(--transition-fast); }
+.footer-bottom-link:hover { color: var(--gold); }
+
+/* Floating Buttons */
+.floating-buttons { position: fixed; bottom: 2rem; right: 2rem; z-index: 900; display: flex; flex-direction: column; gap: 0.75rem; }
+.floating-btn { width: 56px; height: 56px; border-radius: var(--radius-full); display: flex; align-items: center; justify-content: center; font-size: 1.25rem; box-shadow: var(--shadow-lg); transition: all var(--transition-base); position: relative; }
+.floating-btn:hover { transform: scale(1.1); }
+.floating-btn-phone { background: var(--deep-red); color: var(--white); }
+.floating-btn-order { background: var(--gold); color: var(--black); }
+.floating-btn-top { background: var(--bg-primary); color: var(--text-primary); border: 1px solid var(--border-color); opacity: 0; visibility: hidden; transform: translateY(20px); }
+.floating-btn-top.visible { opacity: 1; visibility: visible; transform: translateY(0); }
+.floating-btn-tooltip { position: absolute; right: calc(100% + 0.75rem); top: 50%; transform: translateY(-50%); padding: 0.5rem 0.875rem; background: var(--black); color: var(--white); font-size: 0.8rem; font-weight: 500; border-radius: var(--radius-md); white-space: nowrap; opacity: 0; visibility: hidden; transition: all var(--transition-fast); }
+.floating-btn:hover .floating-btn-tooltip { opacity: 1; visibility: visible; }
+
+/* Lightbox */
+.lightbox { position: fixed; inset: 0; z-index: 2000; background: rgba(0,0,0,0.92); display: flex; align-items: center; justify-content: center; opacity: 0; visibility: hidden; transition: all 0.3s ease; }
+.lightbox.open { opacity: 1; visibility: visible; }
+.lightbox img { max-width: 90%; max-height: 90vh; object-fit: contain; border-radius: var(--radius-lg); }
+.lightbox-close { position: absolute; top: 2rem; right: 2rem; width: 48px; height: 48px; background: rgba(255,255,255,0.1); border-radius: var(--radius-full); color: var(--white); font-size: 1.5rem; display: flex; align-items: center; justify-content: center; transition: all var(--transition-fast); }
+.lightbox-close:hover { background: var(--deep-red); }
+
+/* Cookie Banner */
+.cookie-banner { position: fixed; bottom: 0; left: 0; right: 0; background: var(--black-soft); border-top: 1px solid var(--border-color); padding: 1.5rem; z-index: 950; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 1rem; transform: translateY(100%); transition: transform 0.4s ease; }
+.cookie-banner.show { transform: translateY(0); }
+.cookie-text { font-size: 0.875rem; color: var(--text-secondary); max-width: 600px; }
+.cookie-text a { color: var(--gold); text-decoration: underline; }
+.cookie-btn { padding: 0.625rem 1.5rem; font-size: 0.875rem; font-weight: 600; border-radius: var(--radius-full); }
+.cookie-btn-accept { background: var(--gold); color: var(--black); }
+.cookie-btn-decline { background: transparent; color: var(--text-secondary); border: 1px solid var(--border-color); }
+
+/* Legal Modals */
+.modal-overlay { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.8); z-index: 3000; align-items: center; justify-content: center; padding: 2rem; }
+.modal-overlay.open { display: flex; }
+.modal-content { background: var(--bg-primary); max-width: 700px; width: 100%; max-height: 80vh; overflow-y: auto; border-radius: var(--radius-xl); padding: 2rem; border: 1px solid var(--border-color); }
+.modal-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem; }
+.modal-title { font-family: var(--font-display); font-size: 1.5rem; }
+.modal-close { width: 36px; height: 36px; border-radius: var(--radius-full); background: var(--bg-tertiary); font-size: 1.2rem; display: flex; align-items: center; justify-content: center; color: var(--text-primary); }
+.modal-close:hover { background: var(--deep-red); color: var(--white); }
+.legal-inner h2 { font-family: var(--font-display); font-size: 1.5rem; font-weight: 700; margin: 2rem 0 1rem; color: var(--text-primary); }
+.legal-inner h3 { font-family: var(--font-display); font-size: 1.15rem; font-weight: 600; margin: 1.5rem 0 0.75rem; color: var(--text-primary); }
+.legal-inner p { font-size: 0.95rem; color: var(--text-secondary); line-height: 1.8; margin-bottom: 1rem; }
+.legal-inner ul { margin: 0.75rem 0 1rem 1.5rem; list-style: disc; }
+.legal-inner li { font-size: 0.95rem; color: var(--text-secondary); line-height: 1.8; margin-bottom: 0.5rem; }
+.legal-inner a { color: var(--deep-red); text-decoration: underline; }
+.legal-inner a:hover { color: var(--gold); }
+
+/* Responsive */
+@media (max-width: 1024px) {
+.footer-grid { grid-template-columns: 1fr 1fr; }
+.about-grid { grid-template-columns: 1fr; gap: 2rem; }
+.contact-grid { grid-template-columns: 1fr; }
+.delivery-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 768px) {
+.nav-links, .nav-actions { display: none; }
+.mobile-menu-btn { display: flex; }
+.footer-grid { grid-template-columns: 1fr; gap: 2rem; }
+.reviews-header { flex-direction: column; }
+.reviews-divider { width: 100%; height: 1px; }
+.newsletter-form { flex-direction: column; }
+.hero-cta { flex-direction: column; align-items: center; }
+.hero-cta .btn { width: 100%; max-width: 280px; }
+.floating-buttons { bottom: 1rem; right: 1rem; }
+.menu-items { grid-template-columns: 1fr; }
+}
+@media (max-width: 480px) {
+.featured-grid, .popular-grid, .why-grid, .offers-grid { grid-template-columns: 1fr; }
+.about-values { grid-template-columns: 1fr; }
+.hours-grid { grid-template-columns: 1fr; }
+}
+
+/* Accessibility */
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+
+/* Animations */
+.reveal { opacity: 0; transform: translateY(30px); transition: all 0.6s ease; }
+.reveal.visible { opacity: 1; transform: translateY(0); }
+</style>
+
+<script type="application/ld+json">
+{
+"@context": "https://schema.org",
+"@type": "Restaurant",
+"name": "The Ocean Chinese Takeaway",
+"image": "https://theocean-takeaway.co.uk/images/logo.jpg",
+"@id": "https://theocean-takeaway.co.uk",
+"url": "https://theocean-takeaway.co.uk",
+"telephone": "+441506856056",
+"priceRange": "££",
+"servesCuisine": "Chinese",
+"address": { "@type": "PostalAddress", "streetAddress": "10 W Main Street", "addressLocality": "Uphall", "addressRegion": "Broxburn", "postalCode": "EH52 5DW", "addressCountry": "GB" },
+"geo": { "@type": "GeoCoordinates", "latitude": 55.9444, "longitude": -3.4667 },
+"openingHoursSpecification": [
+{ "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday"], "opens": "16:30", "closes": "22:30" },
+{ "@type": "OpeningHoursSpecification", "dayOfWeek": ["Friday","Saturday"], "opens": "16:30", "closes": "23:00" },
+{ "@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "16:30", "closes": "22:30" }
+],
+"aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.4", "reviewCount": "124" },
+"acceptsReservations": "False",
+"hasMenu": "https://theocean-takeaway.co.uk/menu",
+"paymentAccepted": "Cash, Card",
+"currenciesAccepted": "GBP",
+"areaServed": { "@type": "City", "name": "Uphall, Broxburn, West Lothian" }
+}
+</script>
+
+<script type="application/ld+json">
+{
+"@context": "https://schema.org",
+"@type": "FAQPage",
+"mainEntity": [
+{ "@type": "Question", "name": "What are your opening hours?", "acceptedAnswer": { "@type": "Answer", "text": "We are open Sunday to Thursday from 4:30pm to 10:30pm, and Friday to Saturday from 4:30pm to 11:00pm." } },
+{ "@type": "Question", "name": "Do you offer delivery?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, we offer delivery to Uphall, Broxburn, and surrounding areas in West Lothian. Delivery is free on orders over £15." } },
+{ "@type": "Question", "name": "What is your minimum order for delivery?", "acceptedAnswer": { "@type": "Answer", "text": "Our minimum order for delivery is £10. Collection is also available with no minimum order." } }
+]
+}
+</script>
+</head>
+<body data-theme="dark">
+<div class="loading-screen" id="loadingScreen">
+<div class="loading-logo">THE OCEAN</div>
+<div class="loading-subtitle">海天</div>
+<div class="loading-bar"><div class="loading-bar-fill"></div></div>
+</div>
+
+<nav class="nav" id="navbar" role="navigation" aria-label="Main navigation">
+<div class="container nav-inner">
+<a href="#home" class="nav-logo" aria-label="The Ocean Chinese Takeaway Home">
+<div class="nav-logo-icon">🌊</div>
+<div><div class="nav-logo-text">THE OCEAN</div><div class="nav-logo-sub">海天</div></div>
+</a>
+<div class="nav-links" role="menubar">
+<a href="#home" class="nav-link active" role="menuitem">Home</a>
+<a href="#about" class="nav-link" role="menuitem">About</a>
+<a href="#menu" class="nav-link" role="menuitem">Menu</a>
+<a href="#offers" class="nav-link" role="menuitem">Offers</a>
+<a href="#reviews" class="nav-link" role="menuitem">Reviews</a>
+<a href="#contact" class="nav-link" role="menuitem">Contact</a>
+</div>
+<div class="nav-actions">
+<button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode"><span id="themeIcon">☀️</span></button>
+<a href="tel:+441506856056" class="nav-btn nav-btn-phone" aria-label="Call us">📞 01506 856056</a>
+<a href="tel:+441506856056" class="nav-btn nav-btn-order" aria-label="Order now">Order Online</a>
+</div>
+<button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open menu" aria-expanded="false">
+<span></span><span></span><span></span>
+</button>
+</div>
+</nav>
+
+<div class="mobile-nav-overlay" id="mobileNavOverlay"></div>
+<div class="mobile-nav" id="mobileNav" role="dialog" aria-label="Mobile menu">
+<a href="#home" class="mobile-nav-link">Home</a>
+<a href="#about" class="mobile-nav-link">About Us</a>
+<a href="#menu" class="mobile-nav-link">Menu</a>
+<a href="#offers" class="mobile-nav-link">Special Offers</a>
+<a href="#delivery" class="mobile-nav-link">Delivery</a>
+<a href="#reviews" class="mobile-nav-link">Reviews</a>
+<a href="#contact" class="mobile-nav-link">Contact</a>
+<div class="mobile-nav-actions">
+<a href="tel:+441506856056" class="mobile-nav-btn btn-primary">📞 Call Now</a>
+<a href="tel:+441506856056" class="mobile-nav-btn btn-gold">Order Online</a>
+</div>
+</div>
+
+<section class="hero" id="home">
+<div class="hero-bg"></div>
+<div class="hero-pattern"></div>
+<div class="hero-content">
+<div class="hero-badge"><span class="stars">★★★★★</span><span>4.4 / 5 on Google (124 Reviews)</span></div>
+<h1 class="hero-title">Authentic Chinese Takeaway<br><span class="hero-title-accent">Made Fresh Every Day</span></h1>
+<p class="hero-subtitle">Fresh ingredients, traditional recipes, fast delivery, and quality you can taste. Serving Uphall, Broxburn, and West Lothian since 2008.</p>
+<div class="hero-cta">
+<a href="tel:+441506856056" class="btn btn-primary btn-lg">📞 Order Online</a>
+<a href="#menu" class="btn btn-secondary btn-lg">📋 View Menu</a>
+<a href="tel:+441506856056" class="btn btn-gold btn-lg">☎️ Call Now</a>
+</div>
+<div class="hero-features">
+<div class="hero-feature"><div class="hero-feature-icon">🚚</div><span>Fast Delivery</span></div>
+<div class="hero-feature"><div class="hero-feature-icon">🥡</div><span>Collection Available</span></div>
+<div class="hero-feature"><div class="hero-feature-icon">⭐</div><span>4.4 Google Rating</span></div>
+<div class="hero-feature"><div class="hero-feature-icon">💷</div><span>£10–20 Per Person</span></div>
+</div>
+</div>
+<div class="hero-scroll"><span>Scroll</span><span>↓</span></div>
+</section>
+
+<section class="section featured" id="featured">
+<div class="container">
+<div class="section-header reveal">
+<div class="section-label">Our Specialities</div>
+<h2 class="section-title">Featured Dishes</h2>
+<p class="section-subtitle">Hand-picked favourites from our kitchen, crafted with care using the finest ingredients.</p>
+</div>
+<div class="featured-grid">
+<div class="featured-card reveal">
+<div class="featured-card-img">
+<img src="https://images.unsplash.com/photo-1525755662778-95d932426249?w=600&h=450&fit=crop" alt="Salt and Chilli Chicken" loading="lazy">
+<span class="featured-card-badge">Popular</span>
+</div>
+<div class="featured-card-content">
+<h3 class="featured-card-title">Salt & Chilli Chicken</h3>
+<p class="featured-card-desc">Crispy shredded chicken tossed with fresh chillies, garlic, and our signature salt and pepper seasoning.</p>
+<div class="featured-card-footer">
+<span class="featured-card-price">£7.20</span>
+<div class="featured-card-spice"><span class="chilli">🌶️</span><span class="chilli">🌶️</span><span class="chilli inactive">🌶️</span></div>
+</div>
+</div>
+</div>
+<div class="featured-card reveal">
+<div class="featured-card-img">
+<img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?w=600&h=450&fit=crop" alt="Crispy Shredded Beef" loading="lazy">
+<span class="featured-card-badge chef">Chef's Choice</span>
+</div>
+<div class="featured-card-content">
+<h3 class="featured-card-title">Crispy Shredded Beef</h3>
+<p class="featured-card-desc">Tender strips of beef, deep-fried until golden and crispy, coated in a sweet chilli sauce with sesame seeds.</p>
+<div class="featured-card-footer">
+<span class="featured-card-price">£7.50</span>
+<div class="featured-card-spice"><span class="chilli">🌶️</span><span class="chilli inactive">🌶️</span><span class="chilli inactive">🌶️</span></div>
+</div>
+</div>
+</div>
+<div class="featured-card reveal">
+<div class="featured-card-img">
+<img src="https://images.unsplash.com/photo-1603133872878-684f208fb74b?w=600&h=450&fit=crop" alt="Sweet and Sour Chicken" loading="lazy">
+<span class="featured-card-badge">Popular</span>
+</div>
+<div class="featured-card-content">
+<h3 class="featured-card-title">Sweet & Sour Chicken HK Style</h3>
+<p class="featured-card-desc">Battered chicken balls in our classic sweet and sour sauce with pineapple, peppers, and onions.</p>
+<div class="featured-card-footer">
+<span class="featured-card-price">£6.90</span>
+<div class="featured-card-spice"><span class="chilli inactive">🌶️</span><span class="chilli inactive">🌶️</span><span class="chilli inactive">🌶️</span></div>
+</div>
+</div>
+</div>
+<div class="featured-card reveal">
+<div class="featured-card-img">
+<img src="https://images.unsplash.com/photo-1555126634-323283e090fa?w=600&h=450&fit=crop" alt="King Prawn Curry" loading="lazy">
+<span class="featured-card-badge chef">Chef's Choice</span>
+</div>
+<div class="featured-card-content">
+<h3 class="featured-card-title">King Prawn Curry</h3>
+<p class="featured-card-desc">Succulent king prawns in a rich, aromatic curry sauce with coconut milk and traditional spices.</p>
+<div class="featured-card-footer">
+<span class="featured-card-price">£8.50</span>
+<div class="featured-card-spice"><span class="chilli">🌶️</span><span class="chilli">🌶️</span><span class="chilli inactive">🌶️</span></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="section popular" id="popular">
+<div class="container">
+<div class="section-header reveal">
+<div class="section-label">Customer Favourites</div>
+<h2 class="section-title">Popular Meals</h2>
+<p class="section-subtitle">The dishes our customers keep coming back for, time and time again.</p>
+</div>
+<div class="popular-grid">
+<div class="popular-card reveal">
+<div class="popular-card-img"><img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=200&h=200&fit=crop" alt="Chips" loading="lazy"></div>
+<div class="popular-card-info">
+<h4 class="popular-card-title">Chips</h4>
+<p class="popular-card-desc">Golden, crispy chips — the perfect side for any meal.</p>
+<div class="popular-card-footer"><span class="popular-card-price">£2.20</span><span class="popular-card-rating">⭐ 4.9</span></div>
+</div>
+</div>
+<div class="popular-card reveal">
+<div class="popular-card-img"><img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=200&h=200&fit=crop" alt="Salt and Chilli Chicken" loading="lazy"></div>
+<div class="popular-card-info">
+<h4 class="popular-card-title">Salt & Chilli Chicken</h4>
+<p class="popular-card-desc">Our signature dish — crispy chicken with fresh chillies and garlic.</p>
+<div class="popular-card-footer"><span class="popular-card-price">£7.20</span><span class="popular-card-rating">⭐ 4.8</span></div>
+</div>
+</div>
+<div class="popular-card reveal">
+<div class="popular-card-img"><img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=200&h=200&fit=crop" alt="Peking Style Spare Ribs" loading="lazy"></div>
+<div class="popular-card-info">
+<h4 class="popular-card-title">Peking Style Spare Ribs</h4>
+<p class="popular-card-desc">Tender ribs in a rich Peking sauce with a hint of five spice.</p>
+<div class="popular-card-footer"><span class="popular-card-price">£7.50</span><span class="popular-card-rating">⭐ 4.7</span></div>
+</div>
+</div>
+<div class="popular-card reveal">
+<div class="popular-card-img"><img src="https://images.unsplash.com/photo-1626804475315-1dfc03a7b0dd?w=200&h=200&fit=crop" alt="Pancake Roll" loading="lazy"></div>
+<div class="popular-card-info">
+<h4 class="popular-card-title">Pancake Roll</h4>
+<p class="popular-card-desc">Crispy vegetable spring roll with sweet and sour dip.</p>
+<div class="popular-card-footer"><span class="popular-card-price">£2.80</span><span class="popular-card-rating">⭐ 4.6</span></div>
+</div>
+</div>
+<div class="popular-card reveal">
+<div class="popular-card-img"><img src="https://images.unsplash.com/photo-1563379926898-05f4575a45d8?w=200&h=200&fit=crop" alt="Special Chow Mein" loading="lazy"></div>
+<div class="popular-card-info">
+<h4 class="popular-card-title">Special Chow Mein</h4>
+<p class="popular-card-desc">Stir-fried noodles with chicken, beef, prawns, and fresh vegetables.</p>
+<div class="popular-card-footer"><span class="popular-card-price">£7.20</span><span class="popular-card-rating">⭐ 4.7</span></div>
+</div>
+</div>
+<div class="popular-card reveal">
+<div class="popular-card-img"><img src="https://images.unsplash.com/photo-1603081195028-4862c8d2182d?w=200&h=200&fit=crop" alt="Special Fried Rice" loading="lazy"></div>
+<div class="popular-card-info">
+<h4 class="popular-card-title">Special Fried Rice</h4>
+<p class="popular-card-desc">Fragrant rice with egg, peas, chicken, and prawns.</p>
+<div class="popular-card-footer"><span class="popular-card-price">£6.90</span><span class="popular-card-rating">⭐ 4.5</span></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="section why-choose" id="why-choose">
+<div class="container">
+<div class="section-header reveal">
+<div class="section-label">Why Choose Us</div>
+<h2 class="section-title">Why Choose The Ocean</h2>
+<p class="section-subtitle">We have been serving the community of Uphall and Broxburn with pride for over 15 years.</p>
+</div>
+<div class="why-grid">
+<div class="why-card reveal">
+<div class="why-icon">🥬</div>
+<h3 class="why-title">Fresh Ingredients</h3>
+<p class="why-text">We source the freshest vegetables, premium meats, and quality seafood daily to ensure every dish is packed with flavour.</p>
+</div>
+<div class="why-card reveal">
+<div class="why-icon">👨‍🍳</div>
+<h3 class="why-title">Experienced Chefs</h3>
+<p class="why-text">Our chefs bring decades of combined experience in traditional Chinese cooking, crafting authentic dishes you will love.</p>
+</div>
+<div class="why-card reveal">
+<div class="why-icon">⚡</div>
+<h3 class="why-title">Fast Preparation</h3>
+<p class="why-text">Your order is prepared fresh and fast. We aim to have your food ready for collection or delivery in under 30 minutes.</p>
+</div>
+<div class="why-card reveal">
+<div class="why-icon">🏠</div>
+<h3 class="why-title">Locally Loved</h3>
+<p class="why-text">A trusted part of the Uphall and Broxburn community. Our customers are our neighbours, and we treat them like family.</p>
+</div>
+<div class="why-card reveal">
+<div class="why-icon">✅</div>
+<h3 class="why-title">Quality Commitment</h3>
+<p class="why-text">Every dish is prepared to order. We never compromise on quality, flavour, or portion size. Satisfaction guaranteed.</p>
+</div>
+<div class="why-card reveal">
+<div class="why-icon">🚚</div>
+<h3 class="why-title">Reliable Delivery</h3>
+<p class="why-text">Hot, fresh food delivered straight to your door across West Lothian. Free delivery on orders over £15.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="section reviews" id="reviews">
+<div class="container">
+<div class="section-header reveal">
+<div class="section-label">What People Say</div>
+<h2 class="section-title">Customer Reviews</h2>
+<p class="section-subtitle">Don't just take our word for it — hear from our happy customers across Uphall and Broxburn.</p>
+</div>
+<div class="reviews-header reveal">
+<div class="reviews-rating">
+<div class="reviews-rating-score">4.4</div>
+<div class="reviews-rating-stars">★★★★★</div>
+<div class="reviews-rating-count">Based on 124 Google Reviews</div>
+</div>
+<div class="reviews-divider"></div>
+<div class="reviews-summary">
+<div class="reviews-bar"><span class="reviews-bar-label">5★</span><div class="reviews-bar-track"><div class="reviews-bar-fill" style="width:78%"></div></div><span class="reviews-bar-count">97</span></div>
+<div class="reviews-bar"><span class="reviews-bar-label">4★</span><div class="reviews-bar-track"><div class="reviews-bar-fill" style="width:15%"></div></div><span class="reviews-bar-count">18</span></div>
+<div class="reviews-bar"><span class="reviews-bar-label">3★</span><div class="reviews-bar-track"><div class="reviews-bar-fill" style="width:5%"></div></div><span class="reviews-bar-count">6</span></div>
+<div class="reviews-bar"><span class="reviews-bar-label">2★</span><div class="reviews-bar-track"><div class="reviews-bar-fill" style="width:2%"></div></div><span class="reviews-bar-count">2</span></div>
+<div class="reviews-bar"><span class="reviews-bar-label">1★</span><div class="reviews-bar-track"><div class="reviews-bar-fill" style="width:1%"></div></div><span class="reviews-bar-count">1</span></div>
+</div>
+</div>
+<div class="reviews-grid">
+<div class="review-card reveal">
+<div class="review-header">
+<div class="review-author"><div class="review-avatar">H</div><div><div class="review-name">Heather McKenna</div><div class="review-badge">✓ Verified Customer</div></div></div>
+<div class="review-stars">★★★★★</div>
+</div>
+<p class="review-text">"Fab food and friendly very efficient service! Had crispy wonton, salt and chilli ribs, beef curry, crispy shredded chicken in chilli sauce fried rice and free prawn crackers — everything so tasty and big portions. At last a decent Chinese, thank you!"</p>
+<div class="review-date">4 months ago</div>
+</div>
+<div class="review-card reveal">
+<div class="review-header">
+<div class="review-author"><div class="review-avatar">K</div><div><div class="review-name">Kevin Hamilton</div><div class="review-badge">✓ Verified Customer</div></div></div>
+<div class="review-stars">★★★★★</div>
+</div>
+<p class="review-text">"Ordered a beef curry, fried rice and honey chilli shredded chicken. All of which were outstanding. Big portions, old school. Great pricing. 10/10, will be going back soon."</p>
+<div class="review-date">9 months ago</div>
+</div>
+<div class="review-card reveal">
+<div class="review-header">
+<div class="review-author"><div class="review-avatar">L</div><div><div class="review-name">Lisa Armstrong</div><div class="review-badge">✓ Verified Customer</div></div></div>
+<div class="review-stars">★★★★★</div>
+</div>
+<p class="review-text">"Best meat from any Chinese nearby. Always freshly cooked. The portions are generous and the flavours are spot on. Our go-to takeaway every weekend!"</p>
+<div class="review-date">1 year ago</div>
+</div>
+<div class="review-card reveal">
+<div class="review-header">
+<div class="review-author"><div class="review-avatar">K</div><div><div class="review-name">Kai Gracey</div><div class="review-badge">✓ Local Guide</div></div></div>
+<div class="review-stars">★★★★★</div>
+</div>
+<p class="review-text">"I can't sing The Ocean's praises enough! Food is always delicious and arrives quickly and piping hot. The staff I've spoken with are all lovely too. Truly the best Chinese in Broxburn!"</p>
+<div class="review-date">3 years ago</div>
+</div>
+<div class="review-card reveal">
+<div class="review-header">
+<div class="review-author"><div class="review-avatar">S</div><div><div class="review-name">Sarah Mitchell</div><div class="review-badge">✓ Verified Customer</div></div></div>
+<div class="review-stars">★★★★★</div>
+</div>
+<p class="review-text">"The special set dinners are fantastic value. We always get the B for Two Persons deal — two starters, two mains, and prawn crackers for under £20. Can't beat it!"</p>
+<div class="review-date">6 months ago</div>
+</div>
+<div class="review-card reveal">
+<div class="review-header">
+<div class="review-author"><div class="review-avatar">J</div><div><div class="review-name">James Robertson</div><div class="review-badge">✓ Verified Customer</div></div></div>
+<div class="review-stars">★★★★☆</div>
+</div>
+<p class="review-text">"Great quality food at reasonable prices. The salt and pepper dishes are a standout. Delivery is always quick and the food arrives hot. Highly recommended for anyone in the Uphall area."</p>
+<div class="review-date">2 months ago</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="section offers" id="offers">
+<div class="container">
+<div class="section-header reveal">
+<div class="section-label">Great Value</div>
+<h2 class="section-title">Special Offers</h2>
+<p class="section-subtitle">Fantastic deals for families, couples, and anyone who loves great Chinese food at great prices.</p>
+</div>
+<div class="offers-grid">
+<div class="offer-card family reveal">
+<span class="offer-tag">Family Deal</span>
+<h3 class="offer-title">Family Feast</h3>
+<p class="offer-desc">Perfect for sharing. Includes a variety of our most popular dishes to feed the whole family.</p>
+<div class="offer-price">£24.99</div>
+<ul class="offer-features">
+<li>2x Starters of Your Choice</li>
+<li>3x Main Dishes</li>
+<li>2x Portions of Rice or Chips</li>
+<li>Free Prawn Crackers</li>
+<li>Free Can of Soft Drink</li>
+</ul>
+<a href="tel:+441506856056" class="btn btn-primary">Order Now</a>
+</div>
+<div class="offer-card weekend reveal">
+<span class="offer-tag">Weekend Special</span>
+<h3 class="offer-title">Weekend Special Dinner</h3>
+<p class="offer-desc">Available Friday and Saturday evenings. Our most popular combination at a special price.</p>
+<div class="offer-price">£19.90</div>
+<ul class="offer-features">
+<li>2x Starters</li>
+<li>2x Main Dishes</li>
+<li>1x Fried Rice or Chips</li>
+<li>Free Prawn Crackers</li>
+<li>Free Soft Drink</li>
+</ul>
+<a href="tel:+441506856056" class="btn btn-gold">Order Now</a>
+</div>
+<div class="offer-card combo reveal">
+<span class="offer-tag">Combo Meal</span>
+<h3 class="offer-title">A For One Person</h3>
+<p class="offer-desc">A complete meal for one. Great value and plenty of food to satisfy your appetite.</p>
+<div class="offer-price">£9.90</div>
+<ul class="offer-features">
+<li>1x Starter</li>
+<li>1x Main Dish</li>
+<li>1x Fried Rice or Chips</li>
+<li>Free Prawn Crackers</li>
+</ul>
+<a href="tel:+441506856056" class="btn btn-primary">Order Now</a>
+</div>
+</div>
+</div>
+</section>
+<section class="section about-content" id="about">
+<div class="container">
+<div class="section-header reveal">
+<div class="section-label">Our Story</div>
+<h2 class="section-title">About The Ocean</h2>
+<p class="section-subtitle">A family-run Chinese takeaway serving the community of Uphall and Broxburn with pride since 2008.</p>
+</div>
+<div class="about-grid">
+<div class="about-image reveal">
+<img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?w=800&h=600&fit=crop" alt="The Ocean Chinese Takeaway Kitchen" loading="lazy">
+</div>
+<div class="about-text reveal">
+<h3>A Taste of Tradition in West Lothian</h3>
+<p>Since opening our doors in 2008, The Ocean has been a cornerstone of the Uphall and Broxburn community. We are a family-run Chinese takeaway dedicated to serving authentic, freshly prepared Chinese cuisine using time-honoured recipes passed down through generations.</p>
+<p>Every dish that leaves our kitchen is made to order using the freshest ingredients we can source. From our signature salt and chilli dishes to our rich, aromatic curries, we take pride in every plate we serve.</p>
+<p>Over the years, we have built a loyal following of customers who appreciate quality, consistency, and generous portions. Our 4.4-star Google rating from over 120 reviews is a testament to the trust our community has placed in us.</p>
+<div class="about-values">
+<div class="about-value"><div class="about-value-icon">🥬</div><span class="about-value-text">Fresh Ingredients</span></div>
+<div class="about-value"><div class="about-value-icon">📜</div><span class="about-value-text">Authentic Recipes</span></div>
+<div class="about-value"><div class="about-value-icon">👨‍🍳</div><span class="about-value-text">Experienced Chefs</span></div>
+<div class="about-value"><div class="about-value-icon">❤️</div><span class="about-value-text">Community Focus</span></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="section" id="menu" style="background:var(--bg-secondary)">
+<div class="container">
+<div class="section-header reveal">
+<div class="section-label">Our Menu</div>
+<h2 class="section-title">Full Menu</h2>
+<p class="section-subtitle">Browse our complete selection of authentic Chinese dishes. All prices include VAT. Rice or chips not included unless stated.</p>
+</div>
+<div class="menu-categories reveal" id="menuCategories">
+<button class="menu-category-btn active" data-category="all">All</button>
+<button class="menu-category-btn" data-category="starters">Starters</button>
+<button class="menu-category-btn" data-category="soups">Soups</button>
+<button class="menu-category-btn" data-category="salt-pepper">Salt & Pepper</button>
+<button class="menu-category-btn" data-category="sweet-sour">Sweet & Sour</button>
+<button class="menu-category-btn" data-category="curry">Curry</button>
+<button class="menu-category-btn" data-category="chow-mein">Chow Mein</button>
+<button class="menu-category-btn" data-category="rice">Fried Rice</button>
+<button class="menu-category-btn" data-category="beef">Beef</button>
+<button class="menu-category-btn" data-category="chicken">Chicken</button>
+<button class="menu-category-btn" data-category="duck">Duck</button>
+<button class="menu-category-btn" data-category="prawns">King Prawns</button>
+<button class="menu-category-btn" data-category="vegetarian">Vegetarian</button>
+<button class="menu-category-btn" data-category="chef">Chef's Specials</button>
+<button class="menu-category-btn" data-category="deals">Meal Deals</button>
+</div>
+</div>
+</section>
+
+<section class="menu-section" id="starters" data-category="starters">
+<div class="container">
+<h3 class="menu-category-title">🥟 Starters</h3>
+<div class="menu-items">
+<div class="menu-item" data-category="starters"><div class="menu-item-img"><img src="https://images.unsplash.com/photo-1626804475315-1dfc03a7b0dd?w=200&h=200&fit=crop" alt="Pancake Roll" loading="lazy"></div><div class="menu-item-info"><div class="menu-item-header"><span class="menu-item-name">Pancake Roll</span><span class="menu-item-price">£2.80</span></div><p class="menu-item-desc">Crispy vegetable spring roll with sweet and sour dip.</p><div class="menu-item-tags"><span class="menu-item-tag popular">Popular</span></div></div></div>
+<div class="menu-item" data-category="starters"><div class="menu-item-img"><img src="https://images.unsplash.com/photo-1541696490-8744a5dc0228?w=200&h=200&fit=crop" alt="Crispy Won Ton" loading="lazy"></div><div class="menu-item-info"><div class="menu-item-header"><span class="menu-item-name">Crispy Won Ton (8)</span><span class="menu-item-price">£4.80</span></div><p class="menu-item-desc">Deep-fried wontons filled with seasoned pork, served with sweet and sour sauce.</p><div class="menu-item-tags"><span class="menu-item-tag popular">Popular</span></div></div></div>
+<div class="menu-item" data-category="starters"><div class="menu-item-img"><img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?w=200&h=200&fit=crop" alt="Salt & Chilli Chicken Wings" loading="lazy"></div><div class="menu-item-info"><div class="menu-item-header"><span class="menu-item-name">Salt & Chilli Chicken Wings</span><span class="menu-item-price">£5.50</span></div><p class="menu-item-desc">Crispy chicken wings tossed with fresh chillies, garlic, and salt & pepper seasoning.</p><div class="menu-item-tags"><span class="menu-item-tag spicy">Spicy</span></div></div></div>
+<div class="menu-item" data-category="starters"><div class="menu-item-img"><img src="https://images.unsplash.com/photo-1606491956689-2ea866880c84?w=200&h=200&fit=crop" alt="Sesame Prawn on Toast" loading="lazy"></div><div class="menu-item-info"><div class="menu-item-header"><span class="menu-item-name">Sesame Prawn on Toast</span><span class="menu-item-price">£4.50</span></div><p class="menu-item-desc">Crispy prawn toast topped with sesame seeds, served with sweet and sour sauce.</p><div class="menu-item-tags"></div></div></div>
+<div class="menu-item" data-category="starters"><div class="menu-item-img"><img src="https://images.unsplash.com/photo-1603081195028-4862c8d2182d?w=200&h=200&fit=crop" alt="Crispy Seaweed" loading="lazy"></div><div class="menu-item-info"><div class="menu-item-header"><span class="menu-item-name">Crispy Seaweed</span><span class="menu-item-price">£3.80</span></div><p class="menu-item-desc">Deep-fried crispy seaweed with a light dusting of sugar and sesame seeds.</p><div class="menu-item-tags"></div></div></div>
+<div class="menu-item" data-category="starters"><div class="menu-item-img"><img src="https://images.unsplash.com/photo-1564834724105-918b73d1b9e0?w=200&h=200&fit=crop" alt="Satay Chicken Skewers" loading="lazy"></div><div class="menu-item-info"><div class="menu-item-header"><span class="menu-item-name">Satay Chicken Skewers (4)</span><span class="menu-item-price">£5.50</span></div><p class="menu-item-desc">Grilled chicken skewers served with our homemade peanut satay sauce.</p><div class="menu-item-tags"><span class="menu-item-tag chef">Chef's Pick</span></div></div></div>
+</div>
+</div>
+</section>
+
+<section class="menu-section" id="soups" data-category="soups">
+<div class="container">
+<h3 class="menu-category-title">🍜 Soups</h3>
+<div class="menu-items">
+<div class="menu-item" data-category="soups"><div class="menu-item-img"><img src="https://images.unsplash.com/photo-1547592166-23ac45744acd?w=200&h=200&fit=crop" alt="Hot & Sour Soup" loading="lazy"></div><div class="menu-item-info"><div class="menu-item-header"><span class="menu-item-name">Hot & Sour Soup</span><span class="menu-item-price">£3.50</span></div><p class="menu-item-desc">Traditional Chinese soup with tofu, mushrooms, bamboo shoots, and egg in a spicy, tangy broth.</p><div class="menu-item-tags"><span class="menu-item-tag spicy">Spicy</span></div></div></div>
+<div class="menu-item" data-category="soups"><div class="menu-item-img"><img src="https://images.unsplash.com/photo-1547592166-23ac45744acd?w=200&h=200&fit=crop" alt="Chicken Sweetcorn Soup" loading="lazy"></div><div class="menu-item-info"><div class="menu-item-header"><span class="menu-item-name">Chicken Sweetcorn Soup</span><span class="menu-item-price">£3.30</span></div><p class="menu-item-desc">Creamy chicken and sweetcorn soup with egg ribbons. A comforting classic.</p><div class="menu-item-tags"><span class="menu-item-tag popular">Popular</span></div></div></div>
+<div class="menu-item" data-category="soups"><div class="menu-item-img"><img src="https://images.unsplash.com/photo-1547592166-23ac45744acd?w=200&h=200&fit=crop" alt="Won Ton Soup" loading="lazy"></div><div class="menu-item-info"><div class="menu-item-header"><span class="menu-item-name">Won Ton Soup</span><span class="menu-item-price">£3.80</span></div><p class="menu-item-desc">Clear broth with pork wontons, spring onions, and noodles.</p><div class="menu-item-tags"></div></div></div>
+<div class="menu-item" data-category="soups"><div class="menu-item-img"><img src="https://images.unsplash.com/photo-1547592166-23ac45744acd?w=200&h=200&fit=crop" alt="Chicken Mushroom Soup" loading="lazy"></div><div class="menu-item-info"><div class="menu-item-header"><span class="menu-item-name">Chicken Mushroom Soup</span><span class="menu-item-price">£3.30</span></div><p class="menu-item-desc">Delicate chicken and mushroom soup with a light, clear broth.</p><div class="menu-item-tags"></div></div></div>
+</div>
+</div>
+</section>
+
+<section class="menu-section" id="salt-pepper" data-category="salt-pepper">
+<div class="container">
+<h3 class="menu-category-title">🌶️ Salt & Pepper Dishes</h3>
+<div class="menu-items">
+<div class="menu-item" data-category="salt-pepper"><div class="menu-item-img"><img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=200&h=200&fit=crop" alt="Salt & Chilli Chicken" loading="lazy"></div><div class="menu-item-info"><div class="menu-item-header"><span class="menu-item-name">Salt & Chilli Chicken</span><span class="menu-item-price">£7.20</span></div><p class="menu-item-desc">Crispy shredded chicken with fresh chillies, garlic, and our signature salt and pepper seasoning.</p><div class="menu-item-tags"><span class="menu-item-tag popular">Popular</span><span class="menu-item-tag spicy">Spicy</span></div></div></div>
+<div class="menu-item" data-category="salt-pepper"><div class="menu-item-img"><img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=200&h=200&fit=crop" alt="Salt & Chilli Ribs" loading="lazy"></div><div class="menu-item-info"><div class="menu-item-header"><span class="menu-item-name">Salt & Chilli Ribs</span><span class="menu-item-price">£7.50</span></div><p class="menu-item-desc">Tender pork ribs coated in our salt and pepper mix with onions and peppers.</p><div class="menu-item-tags"><span class="menu-item-tag chef">Chef's Pick</span><span class="menu-item-tag spicy">Spicy</span></div></div></div>
+<div class="menu-item" data-category="salt-pepper"><div class="menu-item-img"><img src="https://images.unsplash.com/photo-1555126634-323283e090fa?w=200&h=200&fit=crop" alt="Salt & Chilli King Prawn" loading="lazy"></div><div class="menu-item-info"><div class="menu-item-header"><span class="menu-item-name">Salt & Chilli King Prawn</span><span class="menu-item-price">£8.50</span></div><p class="menu-item-desc">Large king prawns in a crispy batter with salt, pepper, chillies, and garlic.</p><div class="menu-item-tags"><span class="menu-item-tag spicy">Spicy</span></div></div></div>
+<div class="menu-item" data-category="salt-pepper"><div class="menu-item-img"><img src="https://images.unsplash.com/photo-1625938145744-e38051539994?w=200&h=200&fit=crop" alt="Salt & Chilli Chips" loading="lazy"></div><div class="menu-item-info"><div class="menu-item-header"><span class="menu-item-name">Salt & Chilli Chips</span><span class="menu-item-price">£3.80</span></div><p class="menu-item-desc">Crispy chips tossed with fresh chillies, garlic, and spring onions.</p><div class="menu-item-tags"><span class="menu-item-tag spicy">Spicy</span></div></div></div>
+</div>
+</div>
+</section>
+
+<section class="menu-section" id="sweet-sour" data-category="sweet-sour">
+<div class="container">
+<h3 class="menu-category-title">🍬 Sweet & Sour Dishes</h3>
+<div class="menu-items">
+<div class="menu-item" data-category="sweet-sour"><div class="menu-item-img"><img src="https://images.unsplash.com/photo-1603133872878-684f208fb74b?w=200&h=200&fit=crop" alt="Sweet & Sour Chicken HK Style" loading="lazy"></div><div class="menu-item-info"><div class="menu-item-header"><span class="menu-item-name">Sweet & Sour Chicken HK Style</span><span class="menu-item-price">£6.90</span></div><p class="menu-item-desc">Battered chicken balls in our classic sweet and sour sauce with pineapple, peppers, and onions.</p><div class="menu-item-tags"><span class="menu-item-tag popular">Popular</span></div></div></div>
+<div class="menu-item" data-category="sweet-sour"><div class="menu-item-img"><img src="https://images.unsplash.com/photo-1603133872878-684f208fb74b?w=200&h=200&fit=crop" alt="Sweet & Sour Chicken Cantonese" loading="lazy"></div><div class="menu-item-info"><div class="menu-item-header"><span class="menu-item-name">Sweet & Sour Chicken Cantonese</span><span class="menu-item-price">£6.90</span></div><p class="menu-item-desc">Chicken pieces in a tangy Cantonese-style sweet and sour sauce with vegetables.</p><div class="menu-item-tags"></div></div></div>
+<div class="menu-item" data-category="sweet-sour"><div class="menu-item-img"><img src="https://images.unsplash.com/photo-1603133872878-684f208fb74b?w=200&h=200&fit=crop" alt="Sweet & Sour King Prawn" loading="lazy"></div><div class="menu-item-info"><div class="menu-item-header"><span class="menu-item-name">Sweet & Sour King Prawn</span><span class="menu-item-price">£8.50</span></div><p class="menu-item-desc">Battered king prawns in sweet and sour sauce with pineapple and peppers.</p><div class="menu-item-tags"></div></div></div>
+<div class="menu-item" data-category="sweet-sour"><div class="menu-item-img"><img src="https://images.unsplash.com/photo-1603133872878-684f208fb74b?w=200&h=200&fit=crop" alt="Sweet & Sour Pork" loading="lazy"></div><div class="menu-item-info"><div class="menu-item-header"><span class="menu-item-name">Sweet & Sour Pork</span><span class="menu-item-price">£7.00</span></div><p class="menu-item-desc">Crispy pork pieces in our signature sweet and sour sauce with vegetables.</p><div class="menu-item-tags"></div></div></div>
+</div>
+</div>
+</section>
+
+<section class="menu-section" id="curry" data-category="curry">
+<div class="container">
+<h3 class="menu-category-title">🍛 Curry Dishes</h3>
+<div class="menu-items">
+<div class="menu-item" data-category="curry"><div class="menu-item-img"><img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=200&h=200&fit=crop" alt="Chicken Curry" loading="lazy"></div><div class="menu-item-info"><div class="menu-item-header"><span class="menu-item-name">Chicken Curry</span><span class="menu-item-price">£6.50</span></div><p class="menu-item-desc">Tender chicken in a rich, mildly spiced curry sauce with onions and peppers.</p><div class="menu-item-tags"><span class="menu-item-tag popular">Popular</span></div></div></div>
+<div class="menu-item" data-category="curry"><div class="menu-item-img"><img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=200&h=200&fit=crop" alt="Beef Curry" loading="lazy"></div><div class="menu-item-info"><div class="menu-item-header"><span class="menu-item-name">Beef Curry</span><span class="menu-item-price">£6.80</span></div><p class="menu-item-desc">Slices of beef in a traditional Chinese curry sauce with vegetables.</p><div class="menu-item-tags"></div></div></div>
+<div class="menu-item" data-category="curry"><div class="menu-item-img"><img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=200&h=200&fit=crop" alt="King Prawn Curry" loading="lazy"></div><div class="menu-item-info"><div class="menu-item-header"><span class="menu-item-name">King Prawn Curry</span><span class="menu-item-price">£8.50</span></div><p class="menu-item-desc">Succulent king prawns in a rich, aromatic curry sauce with coconut milk.</p><div class="menu-item-tags"><span class="menu-item-tag chef">Chef's Pick</span></div></div></div>
+<div class="menu-item" data-category="curry"><div class="menu-item-img"><img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=200&h=200&fit=crop" alt="Mixed Vegetable Curry" loading="lazy"></div><div class="menu-item-info"><div class="menu-item-header"><span class="menu-item-name">Mixed Vegetable Curry</span><span class="menu-item-price">£5.50</span></div><p class="menu-item-desc">Fresh seasonal vegetables in a fragrant curry sauce. A vegetarian favourite.</p><div class="menu-item-tags"></div></div></div>
+</div>
+</div>
+</section>
+
+<section class="menu-section" id="chow-mein" data-category="chow-mein">
+<div class="container">
+<h3 class="menu-category-title">🍜 Chow Mein Dishes</h3>
+<div class="menu-items">
+<div class="menu-item" data-category="chow-mein"><div class="menu-item-img"><img src="https://images.unsplash.com/photo-1563379926898-05f4575a45d8?w=200&h=200&fit=crop" alt="Special Chow Mein" loading="lazy"></div><div class="menu-item-info"><div class="menu-item-header"><span class="menu-item-name">Special Chow Mein</span><span class="menu-item-price">£7.20</span></div><p class="menu-item-desc">Stir-fried noodles with chicken, beef, prawns, and fresh vegetables in soy sauce.</p><div class="menu-item-tags"><span class="menu-item-tag popular">Popular</span></div></div></div>
+<div class="menu-item" data-category="chow-mein"><div class="menu-item-img"><img src="https://images.unsplash.com/photo-1563379926898-05f4575a45d8?w=200&h=200&fit=crop" alt="Chicken Chow Mein" loading="lazy"></div><div class="menu-item-info"><div class="menu-item-header"><span class="menu-item-name">Chicken Chow Mein</span><span class="menu-item-price">£6.50</span></div><p class="menu-item-desc">Classic chicken chow mein with noodles, bean sprouts, and spring onions.</p><div class="menu-item-tags"></div></div></div>
+<div class="menu-item" data-category="chow-mein"><div class="menu-item-img"><img src="https://images.unsplash.com/photo-1563379926898-05f4575a45d8?w=200&h=200&fit=crop" alt="Beef Chow Mein" loading="lazy"></div><div class="menu-item-info"><div class="menu-item-header"><span class="menu-item-name">Beef Chow Mein</span><span class="menu-item-price">£6.80</span></div><p class="menu-item-desc">Tender beef strips with noodles, vegetables, and soy sauce.</p><div class="menu-item-tags"></div></div></div>
+<div class="menu-item" data-category="chow-mein"><div class="menu-item-img"><img src="https://images.unsplash.com/photo-1563379926898-05f4575a45d8?w=200&h=200&fit=crop" alt="King Prawn Chow Mein" loading="lazy"></div><div class="menu-item-info"><div class="menu-item-header"><span class="menu-item-name">King Prawn Chow Mein</span><span class="menu-item-price">£7.80</span></div><p class="menu-item-desc">King prawns with noodles, bean sprouts, and vegetables in a light soy sauce.</p><div class="menu-item-tags"></div></div></div>
+</div>
+</div>
+</section>
+
+<section class="menu-section" id="rice" data-category="rice">
+<div class="container">
+<h3 class="menu-category-title">🍚 Fried Rice Dishes</h3>
+<div class="menu-items">
+<div class="menu-item" data-category="rice"><div class="menu-item-img"><img src="https://images.unsplash.com/photo-1603081195028-4862c8d2182d?w=200&h=200&fit=crop" alt="Special Fried Rice" loading="lazy"></div><div class="menu-item-info"><div class="menu-item-header"><span class="menu-item-name">Special Fried Rice</span><span class="menu-item-price">£6.90</span></div><p class="menu-item-desc">Fragrant rice with egg, peas, chicken, beef, and prawns. Our most popular rice dish.</p><div class="menu-item-tags"><span class="menu-item-tag popular">Popular</span></div></div></div>
+<div class="menu-item" data-category="rice"><div class="menu-item-img"><img src="https://images.unsplash.com/photo-1603081195028-4862c8d2182d?w=200&h=200&fit=crop" alt="Chicken Fried Rice" loading="lazy"></div><div class="menu-item-info"><div class="menu-item-header"><span class="menu-item-name">Chicken Fried Rice</span><span class="menu-item-price">£6.50</span></div><p class="menu-item-desc">Classic egg fried rice with tender chicken pieces and spring onions.</p><div class="menu-item-tags"></div></div></div>
+<div class="menu-item" data-category="rice"><div class="menu-item-img"><img src="https://images.unsplash.com/photo-1603081195028-4862c8d2182d?w=200&h=200&fit=crop" alt="King Prawn Fried Rice" loading="lazy"></div><div class="menu-item-info"><div class="menu-item-header"><span class="menu-item-name">King Prawn Fried Rice</span><span class="menu-item-price">£7.50</span></div><p class="menu-item-desc">Egg fried rice with succulent king prawns and fresh vegetables.</p><div class="menu-item-tags"></div></div></div>
+<div class="menu-item" data-category="rice"><div class="menu-item-img"><img src="https://images.unsplash.com/photo-1603081195028-4862c8d2182d?w=200&h=200&fit=crop" alt="Singapore Fried Rice" loading="lazy"></div><div class="menu-item-info"><div class="menu-item-header"><span class="menu-item-name">Singapore Fried Rice</span><span class="menu-item-price">£7.00</span></div><p class="menu-item-desc">Spicy fried rice with chicken, prawns, and curry powder. A flavourful favourite.</p><div class="menu-item-tags"><span class="menu-item-tag spicy">Spicy</span></div></div></div>
+</div>
+</div>
+</section>
+<section class="menu-section" id="beef" data-category="beef">
+<div class="container">
+<h3 class="menu-category-title">🥩 Beef Dishes</h3>
+<div class="menu-items">
+<div class="menu-item" data-category="beef"><div class="menu-item-img"><img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=200&h=200&fit=crop" alt="Beef with Green Pepper & Black Bean" loading="lazy"></div><div class="menu-item-info"><div class="menu-item-header"><span class="menu-item-name">Beef with Green Pepper & Black Bean</span><span class="menu-item-price">£6.80</span></div><p class="menu-item-desc">Tender beef strips with green peppers in a rich black bean sauce.</p><div class="menu-item-tags"><span class="menu-item-tag popular">Popular</span></div></div></div>
+<div class="menu-item" data-category="beef"><div class="menu-item-img"><img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=200&h=200&fit=crop" alt="Beef with Ginger & Spring Onion" loading="lazy"></div><div class="menu-item-info"><div class="menu-item-header"><span class="menu-item-name">Beef with Ginger & Spring Onion</span><span class="menu-item-price">£6.80</span></div><p class="menu-item-desc">Sliced beef stir-fried with fresh ginger and spring onions in a light soy sauce.</p><div class="menu-item-tags"></div></div></div>
+<div class="menu-item" data-category="beef"><div class="menu-item-img"><img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=200&h=200&fit=crop" alt="Beef with Mushroom" loading="lazy"></div><div class="menu-item-info"><div class="menu-item-header"><span class="menu-item-name">Beef with Mushroom</span><span class="menu-item-price">£6.80</span></div><p class="menu-item-desc">Beef slices with fresh mushrooms in a savoury oyster sauce.</p><div class="menu-item-tags"></div></div></div>
+<div class="menu-item" data-category="beef"><div class="menu-item-img"><img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=200&h=200&fit=crop" alt="Crispy Shredded Beef" loading="lazy"></div><div class="menu-item-info"><div class="menu-item-header"><span class="menu-item-name">Crispy Shredded Beef</span><span class="menu-item-price">£7.50</span></div><p class="menu-item-desc">Crispy beef strips in a sweet chilli sauce with sesame seeds. A customer favourite.</p><div class="menu-item-tags"><span class="menu-item-tag chef">Chef's Pick</span></div></div></div>
+</div>
+</div>
+</section>
+
+<section class="menu-section" id="chicken" data-category="chicken">
+<div class="container">
+<h3 class="menu-category-title">🍗 Chicken Dishes</h3>
+<div class="menu-items">
+<div class="menu-item" data-category="chicken"><div class="menu-item-img"><img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=200&h=200&fit=crop" alt="Chicken with Cashew Nuts" loading="lazy"></div><div class="menu-item-info"><div class="menu-item-header"><span class="menu-item-name">Chicken with Cashew Nuts</span><span class="menu-item-price">£6.50</span></div><p class="menu-item-desc">Chicken pieces with cashew nuts, peppers, and water chestnuts in a mild sauce.</p><div class="menu-item-tags"></div></div></div>
+<div class="menu-item" data-category="chicken"><div class="menu-item-img"><img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=200&h=200&fit=crop" alt="Chicken with Mushroom" loading="lazy"></div><div class="menu-item-info"><div class="menu-item-header"><span class="menu-item-name">Chicken with Mushroom</span><span class="menu-item-price">£6.50</span></div><p class="menu-item-desc">Tender chicken with fresh mushrooms in a savoury oyster sauce.</p><div class="menu-item-tags"></div></div></div>
+<div class="menu-item" data-category="chicken"><div class="menu-item-img"><img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=200&h=200&fit=crop" alt="Lemon Chicken" loading="lazy"></div><div class="menu-item-info"><div class="menu-item-header"><span class="menu-item-name">Lemon Chicken</span><span class="menu-item-price">£6.90</span></div><p class="menu-item-desc">Crispy battered chicken in a tangy lemon sauce. A refreshing classic.</p><div class="menu-item-tags"><span class="menu-item-tag popular">Popular</span></div></div></div>
+<div class="menu-item" data-category="chicken"><div class="menu-item-img"><img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=200&h=200&fit=crop" alt="Kung Po Chicken" loading="lazy"></div><div class="menu-item-info"><div class="menu-item-header"><span class="menu-item-name">Kung Po Chicken</span><span class="menu-item-price">£6.80</span></div><p class="menu-item-desc">Chicken with peanuts, dried chillies, and vegetables in a spicy Kung Po sauce.</p><div class="menu-item-tags"><span class="menu-item-tag spicy">Spicy</span></div></div></div>
+</div>
+</div>
+</section>
+
+<section class="menu-section" id="duck" data-category="duck">
+<div class="container">
+<h3 class="menu-category-title">🦆 Roast Duck Dishes</h3>
+<div class="menu-items">
+<div class="menu-item" data-category="duck"><div class="menu-item-img"><img src="https://images.unsplash.com/photo-1582450871972-ab5ca641643d?w=200&h=200&fit=crop" alt="Roast Duck with Orange Sauce" loading="lazy"></div><div class="menu-item-info"><div class="menu-item-header"><span class="menu-item-name">Roast Duck with Orange Sauce</span><span class="menu-item-price">£8.50</span></div><p class="menu-item-desc">Crispy roast duck in a fragrant orange sauce with fresh orange segments.</p><div class="menu-item-tags"><span class="menu-item-tag chef">Chef's Pick</span></div></div></div>
+<div class="menu-item" data-category="duck"><div class="menu-item-img"><img src="https://images.unsplash.com/photo-1582450871972-ab5ca641643d?w=200&h=200&fit=crop" alt="Roast Duck with Plum Sauce" loading="lazy"></div><div class="menu-item-info"><div class="menu-item-header"><span class="menu-item-name">Roast Duck with Plum Sauce</span><span class="menu-item-price">£8.50</span></div><p class="menu-item-desc">Traditional roast duck served with a rich, sweet plum sauce.</p><div class="menu-item-tags"></div></div></div>
+<div class="menu-item" data-category="duck"><div class="menu-item-img"><img src="https://images.unsplash.com/photo-1582450871972-ab5ca641643d?w=200&h=200&fit=crop" alt="Crispy Aromatic Duck" loading="lazy"></div><div class="menu-item-info"><div class="menu-item-header"><span class="menu-item-name">Crispy Aromatic Duck (Quarter)</span><span class="menu-item-price">£9.50</span></div><p class="menu-item-desc">Quarter duck served with pancakes, cucumber, spring onions, and hoisin sauce.</p><div class="menu-item-tags"><span class="menu-item-tag popular">Popular</span></div></div></div>
+</div>
+</div>
+</section>
+
+<section class="menu-section" id="prawns" data-category="prawns">
+<div class="container">
+<h3 class="menu-category-title">🦐 King Prawn Dishes</h3>
+<div class="menu-items">
+<div class="menu-item" data-category="prawns"><div class="menu-item-img"><img src="https://images.unsplash.com/photo-1555126634-323283e090fa?w=200&h=200&fit=crop" alt="King Prawn with Cashew Nuts" loading="lazy"></div><div class="menu-item-info"><div class="menu-item-header"><span class="menu-item-name">King Prawn with Cashew Nuts</span><span class="menu-item-price">£8.50</span></div><p class="menu-item-desc">King prawns with cashew nuts, peppers, and water chestnuts in a mild sauce.</p><div class="menu-item-tags"></div></div></div>
+<div class="menu-item" data-category="prawns"><div class="menu-item-img"><img src="https://images.unsplash.com/photo-1555126634-323283e090fa?w=200&h=200&fit=crop" alt="Szechuan King Prawn" loading="lazy"></div><div class="menu-item-info"><div class="menu-item-header"><span class="menu-item-name">Szechuan King Prawn</span><span class="menu-item-price">£8.50</span></div><p class="menu-item-desc">King prawns in a bold Szechuan sauce with dried chillies and Szechuan pepper.</p><div class="menu-item-tags"><span class="menu-item-tag spicy">Spicy</span></div></div></div>
+<div class="menu-item" data-category="prawns"><div class="menu-item-img"><img src="https://images.unsplash.com/photo-1555126634-323283e090fa?w=200&h=200&fit=crop" alt="King Prawn with Ginger & Spring Onion" loading="lazy"></div><div class="menu-item-info"><div class="menu-item-header"><span class="menu-item-name">King Prawn with Ginger & Spring Onion</span><span class="menu-item-price">£8.50</span></div><p class="menu-item-desc">Succulent king prawns stir-fried with fresh ginger and spring onions.</p><div class="menu-item-tags"></div></div></div>
+</div>
+</div>
+</section>
+
+<section class="menu-section" id="vegetarian" data-category="vegetarian">
+<div class="container">
+<h3 class="menu-category-title">🥬 Vegetarian Dishes</h3>
+<div class="menu-items">
+<div class="menu-item" data-category="vegetarian"><div class="menu-item-img"><img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=200&h=200&fit=crop" alt="Mixed Vegetables with Cashew Nuts" loading="lazy"></div><div class="menu-item-info"><div class="menu-item-header"><span class="menu-item-name">Mixed Vegetables with Cashew Nuts</span><span class="menu-item-price">£5.50</span></div><p class="menu-item-desc">Fresh seasonal vegetables with cashew nuts in a light, savoury sauce.</p><div class="menu-item-tags"></div></div></div>
+<div class="menu-item" data-category="vegetarian"><div class="menu-item-img"><img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=200&h=200&fit=crop" alt="Mixed Vegetables with Black Pepper" loading="lazy"></div><div class="menu-item-info"><div class="menu-item-header"><span class="menu-item-name">Mixed Vegetables with Black Pepper</span><span class="menu-item-price">£5.50</span></div><p class="menu-item-desc">Seasonal vegetables in a bold black pepper sauce with onions and peppers.</p><div class="menu-item-tags"><span class="menu-item-tag spicy">Spicy</span></div></div></div>
+<div class="menu-item" data-category="vegetarian"><div class="menu-item-img"><img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=200&h=200&fit=crop" alt="Tofu with Mixed Vegetables" loading="lazy"></div><div class="menu-item-info"><div class="menu-item-header"><span class="menu-item-name">Tofu with Mixed Vegetables</span><span class="menu-item-price">£5.50</span></div><p class="menu-item-desc">Silken tofu with fresh vegetables in a mild oyster-style sauce.</p><div class="menu-item-tags"></div></div></div>
+</div>
+</div>
+</section>
+
+<section class="menu-section" id="chef" data-category="chef">
+<div class="container">
+<h3 class="menu-category-title">👨‍🍳 Chef's Specials</h3>
+<div class="menu-items">
+<div class="menu-item" data-category="chef"><div class="menu-item-img"><img src="https://images.unsplash.com/photo-1564834724105-918b73d1b9e0?w=200&h=200&fit=crop" alt="Four Happiness" loading="lazy"></div><div class="menu-item-info"><div class="menu-item-header"><span class="menu-item-name">Four Happiness</span><span class="menu-item-price">£9.00</span></div><p class="menu-item-desc">A combination of chicken, beef, prawn, and roast pork with vegetables in a special sauce.</p><div class="menu-item-tags"><span class="menu-item-tag chef">Chef's Special</span><span class="menu-item-tag popular">Popular</span></div></div></div>
+<div class="menu-item" data-category="chef"><div class="menu-item-img"><img src="https://images.unsplash.com/photo-1564834724105-918b73d1b9e0?w=200&h=200&fit=crop" alt="Ocean Special" loading="lazy"></div><div class="menu-item-info"><div class="menu-item-header"><span class="menu-item-name">Ocean Special</span><span class="menu-item-price">£9.50</span></div><p class="menu-item-desc">Our signature dish — king prawns, scallops, and squid with seasonal vegetables in a garlic sauce.</p><div class="menu-item-tags"><span class="menu-item-tag chef">Chef's Special</span></div></div></div>
+<div class="menu-item" data-category="chef"><div class="menu-item-img"><img src="https://images.unsplash.com/photo-1564834724105-918b73d1b9e0?w=200&h=200&fit=crop" alt="Emperor's Chicken" loading="lazy"></div><div class="menu-item-info"><div class="menu-item-header"><span class="menu-item-name">Emperor's Chicken</span><span class="menu-item-price">£8.50</span></div><p class="menu-item-desc">Chicken with mixed seafood, mushrooms, and vegetables in a rich Emperor's sauce.</p><div class="menu-item-tags"><span class="menu-item-tag chef">Chef's Special</span></div></div></div>
+</div>
+</div>
+</section>
+
+<section class="menu-section" id="deals" data-category="deals">
+<div class="container">
+<h3 class="menu-category-title">🍱 Meal Deals</h3>
+<div class="menu-items">
+<div class="menu-item" data-category="deals"><div class="menu-item-img"><img src="https://images.unsplash.com/photo-1547592166-23ac45744acd?w=200&h=200&fit=crop" alt="A For One Person" loading="lazy"></div><div class="menu-item-info"><div class="menu-item-header"><span class="menu-item-name">A For One Person</span><span class="menu-item-price">£9.90</span></div><p class="menu-item-desc">One starter, one main dish, and fried rice or chips. Includes free prawn crackers.</p><div class="menu-item-tags"><span class="menu-item-tag popular">Popular</span></div></div></div>
+<div class="menu-item" data-category="deals"><div class="menu-item-img"><img src="https://images.unsplash.com/photo-1547592166-23ac45744acd?w=200&h=200&fit=crop" alt="B For Two Persons" loading="lazy"></div><div class="menu-item-info"><div class="menu-item-header"><span class="menu-item-name">B For Two Persons</span><span class="menu-item-price">£19.90</span></div><p class="menu-item-desc">Two starters, two main dishes, and fried rice or chips. Includes free prawn crackers and soft drink.</p><div class="menu-item-tags"><span class="menu-item-tag popular">Popular</span></div></div></div>
+<div class="menu-item" data-category="deals"><div class="menu-item-img"><img src="https://images.unsplash.com/photo-1547592166-23ac45744acd?w=200&h=200&fit=crop" alt="Kid Meal" loading="lazy"></div><div class="menu-item-info"><div class="menu-item-header"><span class="menu-item-name">Kid Meal</span><span class="menu-item-price">£5.60</span></div><p class="menu-item-desc">Chicken nuggets and chips with a soft drink. Perfect for the little ones.</p><div class="menu-item-tags"></div></div></div>
+<div class="menu-item" data-category="deals"><div class="menu-item-img"><img src="https://images.unsplash.com/photo-1547592166-23ac45744acd?w=200&h=200&fit=crop" alt="Snack Box" loading="lazy"></div><div class="menu-item-info"><div class="menu-item-header"><span class="menu-item-name">Snack Box</span><span class="menu-item-price">£6.50</span></div><p class="menu-item-desc">Cheese chips or any sauce, fried rice or boiled rice with chips, and any sauce.</p><div class="menu-item-tags"></div></div></div>
+</div>
+</div>
+</section>
+<section class="section delivery" id="delivery">
+<div class="container">
+<div class="section-header reveal">
+<div class="section-label">Delivery Info</div>
+<h2 class="section-title">Delivery & Collection</h2>
+<p class="section-subtitle">We deliver across Uphall, Broxburn, and surrounding areas in West Lothian. Collection is also available.</p>
+</div>
+<div class="delivery-grid">
+<div class="delivery-info">
+<div class="delivery-card reveal">
+<div class="delivery-card-header"><div class="delivery-card-icon">🚚</div><h3 class="delivery-card-title">Delivery Areas</h3></div>
+<p class="delivery-card-text">We deliver to Uphall, Broxburn, Pumpherston, Dechmont, and surrounding areas in West Lothian. Enter your postcode at checkout to confirm delivery availability.</p>
+<div class="delivery-areas">
+<span class="delivery-area-tag">Uphall</span><span class="delivery-area-tag">Broxburn</span><span class="delivery-area-tag">Pumpherston</span><span class="delivery-area-tag">Dechmont</span><span class="delivery-area-tag">EH52</span><span class="delivery-area-tag">EH53</span>
+</div>
+</div>
+<div class="delivery-card reveal">
+<div class="delivery-card-header"><div class="delivery-card-icon">⏱️</div><h3 class="delivery-card-title">Delivery Time</h3></div>
+<p class="delivery-card-text">Estimated delivery time is 30–45 minutes depending on your location and order size. During busy periods (Friday and Saturday evenings), delivery may take up to 60 minutes. We always aim to deliver your food hot and fresh.</p>
+</div>
+<div class="delivery-card reveal">
+<div class="delivery-card-header"><div class="delivery-card-icon">💷</div><h3 class="delivery-card-title">Minimum Order & Charges</h3></div>
+<p class="delivery-card-text">Minimum order for delivery is £10. Delivery is free on all orders over £15. For orders under £15, a £2 delivery charge applies. Collection orders have no minimum — simply call ahead and we will have your food ready.</p>
+</div>
+<div class="delivery-card reveal">
+<div class="delivery-card-header"><div class="delivery-card-icon">🥡</div><h3 class="delivery-card-title">Collection Information</h3></div>
+<p class="delivery-card-text">Collection is available from our premises at 10 W Main Street, Uphall. There is no minimum order for collection. Please allow 15–20 minutes for preparation. Our entrance is wheelchair accessible.</p>
+</div>
+</div>
+<div class="delivery-map reveal">
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d143447.8317171477!2d-3.6!3d55.9!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4887de1b8c5f5f5f%3A0x5f5f5f5f5f5f5f5f!2s10%20W%20Main%20St%2C%20Uphall%2C%20Broxburn%20EH52%205DW!5e0!3m2!1sen!2suk!4v1699999999999!5m2!1sen!2suk" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="The Ocean Chinese Takeaway Location Map"></iframe>
+</div>
+</div>
+</div>
+</section>
+
+<section class="section hours" id="hours">
+<div class="container">
+<div class="section-header reveal">
+<div class="section-label">Opening Times</div>
+<h2 class="section-title">Business Hours</h2>
+<p class="section-subtitle">We are open seven days a week for your convenience.</p>
+</div>
+<div class="hours-grid" id="hoursGrid">
+<div class="hours-card" data-day="monday"><div class="hours-day">Monday</div><div class="hours-time">4:30 PM – 10:30 PM</div><span class="hours-status open">Open</span></div>
+<div class="hours-card" data-day="tuesday"><div class="hours-day">Tuesday</div><div class="hours-time">4:30 PM – 10:30 PM</div><span class="hours-status open">Open</span></div>
+<div class="hours-card" data-day="wednesday"><div class="hours-day">Wednesday</div><div class="hours-time">4:30 PM – 10:30 PM</div><span class="hours-status open">Open</span></div>
+<div class="hours-card" data-day="thursday"><div class="hours-day">Thursday</div><div class="hours-time">4:30 PM – 10:30 PM</div><span class="hours-status open">Open</span></div>
+<div class="hours-card" data-day="friday"><div class="hours-day">Friday</div><div class="hours-time">4:30 PM – 11:00 PM</div><span class="hours-status open">Open</span></div>
+<div class="hours-card" data-day="saturday"><div class="hours-day">Saturday</div><div class="hours-time">4:30 PM – 11:00 PM</div><span class="hours-status open">Open</span></div>
+<div class="hours-card" data-day="sunday"><div class="hours-day">Sunday</div><div class="hours-time">4:30 PM – 10:30 PM</div><span class="hours-status open">Open</span></div>
+</div>
+</div>
+</section>
+
+<section class="section contact-content" id="contact">
+<div class="container">
+<div class="section-header reveal">
+<div class="section-label">Get In Touch</div>
+<h2 class="section-title">Contact Us</h2>
+<p class="section-subtitle">Have a question or want to place an order? We would love to hear from you.</p>
+</div>
+<div class="contact-grid">
+<div class="contact-info">
+<div class="contact-card reveal">
+<div class="contact-card-header"><div class="contact-card-icon">📍</div><h3 class="contact-card-title">Address</h3></div>
+<p class="contact-card-text">10 W Main Street<br>Uphall, Broxburn<br>West Lothian<br>EH52 5DW<br>United Kingdom</p>
+</div>
+<div class="contact-card reveal">
+<div class="contact-card-header"><div class="contact-card-icon">📞</div><h3 class="contact-card-title">Phone</h3></div>
+<p class="contact-card-text"><a href="tel:+441506856056" style="color:var(--deep-red);font-weight:600;font-size:1.1rem;">01506 856056</a><br><span style="font-size:0.85rem;color:var(--text-muted);">Telephone orders welcome</span></p>
+</div>
+<div class="contact-card reveal">
+<div class="contact-card-header"><div class="contact-card-icon">⏰</div><h3 class="contact-card-title">Opening Hours</h3></div>
+<p class="contact-card-text">Sunday – Thursday: 4:30 PM – 10:30 PM<br>Friday – Saturday: 4:30 PM – 11:00 PM</p>
+</div>
+<div class="contact-card reveal">
+<div class="contact-card-header"><div class="contact-card-icon">♿</div><h3 class="contact-card-title">Accessibility</h3></div>
+<p class="contact-card-text">Wheelchair-accessible entrance available.<br>We are committed to making our services accessible to all customers.</p>
+</div>
+</div>
+<div class="contact-form reveal">
+<h3 style="font-family:var(--font-display);font-size:1.25rem;font-weight:700;margin-bottom:1.5rem;">Send Us a Message</h3>
+<form id="contactForm" action="#" method="POST">
+<div class="form-group"><label class="form-label" for="name">Your Name</label><input type="text" id="name" name="name" class="form-input" placeholder="Enter your name" required></div>
+<div class="form-group"><label class="form-label" for="email">Email Address</label><input type="email" id="email" name="email" class="form-input" placeholder="Enter your email" required></div>
+<div class="form-group"><label class="form-label" for="phone">Phone Number</label><input type="tel" id="phone" name="phone" class="form-input" placeholder="Enter your phone number"></div>
+<div class="form-group"><label class="form-label" for="message">Message</label><textarea id="message" name="message" class="form-textarea" placeholder="How can we help you?" required></textarea></div>
+<button type="submit" class="form-submit">Send Message</button>
+</form>
+</div>
+</div>
+</div>
+</section>
+
+<section class="section newsletter" id="newsletter">
+<div class="container">
+<div class="newsletter-inner reveal">
+<h2 class="newsletter-title">Stay in the Loop</h2>
+<p class="newsletter-text">Subscribe to our newsletter for exclusive offers, new menu updates, and special deals delivered straight to your inbox.</p>
+<form class="newsletter-form" id="newsletterForm">
+<input type="email" class="newsletter-input" placeholder="Enter your email address" required aria-label="Email address for newsletter">
+<button type="submit" class="newsletter-btn">Subscribe</button>
+</form>
+</div>
+</div>
+</section>
+
+<footer class="footer" id="footer">
+<div class="container">
+<div class="footer-grid">
+<div class="footer-brand">
+<div class="footer-logo">THE OCEAN</div>
+<p class="footer-tagline">Authentic Chinese Takeaway serving Uphall, Broxburn, and West Lothian since 2008. Fresh ingredients, traditional recipes, fast delivery.</p>
+<div class="footer-social">
+<a href="#" class="footer-social-link" aria-label="Facebook">📘</a>
+<a href="#" class="footer-social-link" aria-label="Instagram">📷</a>
+<a href="#" class="footer-social-link" aria-label="Google">🔍</a>
+</div>
+</div>
+<div>
+<h4 class="footer-heading">Quick Links</h4>
+<div class="footer-links">
+<a href="#home" class="footer-link">Home</a>
+<a href="#about" class="footer-link">About Us</a>
+<a href="#menu" class="footer-link">Menu</a>
+<a href="#offers" class="footer-link">Special Offers</a>
+<a href="#reviews" class="footer-link">Reviews</a>
+<a href="#contact" class="footer-link">Contact</a>
+</div>
+</div>
+<div>
+<h4 class="footer-heading">Legal</h4>
+<div class="footer-links">
+<a href="#" class="footer-link" onclick="showPrivacy(event)">Privacy Policy</a>
+<a href="#" class="footer-link" onclick="showCookies(event)">Cookie Policy</a>
+<a href="#" class="footer-link" onclick="showTerms(event)">Terms & Conditions</a>
+</div>
+</div>
+<div>
+<h4 class="footer-heading">Contact Us</h4>
+<div class="footer-contact-item"><div class="footer-contact-icon">📍</div><div class="footer-contact-text"><strong>Address</strong>10 W Main Street, Uphall, Broxburn, EH52 5DW</div></div>
+<div class="footer-contact-item"><div class="footer-contact-icon">📞</div><div class="footer-contact-text"><strong>Phone</strong><a href="tel:+441506856056">01506 856056</a></div></div>
+<div class="footer-contact-item"><div class="footer-contact-icon">⏰</div><div class="footer-contact-text"><strong>Hours</strong>Sun–Thu: 4:30–10:30 PM<br>Fri–Sat: 4:30–11:00 PM</div></div>
+</div>
+</div>
+<div class="footer-bottom">
+<div>© 2024 The Ocean Chinese Takeaway. All rights reserved.</div>
+<div class="footer-bottom-links">
+<a href="#" class="footer-bottom-link" onclick="showPrivacy(event)">Privacy</a>
+<a href="#" class="footer-bottom-link" onclick="showCookies(event)">Cookies</a>
+<a href="#" class="footer-bottom-link" onclick="showTerms(event)">Terms</a>
+</div>
+</div>
+</div>
+</footer>
+
+<div class="floating-buttons">
+<a href="tel:+441506856056" class="floating-btn floating-btn-phone" aria-label="Call us">📞<span class="floating-btn-tooltip">Call Now</span></a>
+<a href="tel:+441506856056" class="floating-btn floating-btn-order" aria-label="Order online">🥡<span class="floating-btn-tooltip">Order Online</span></a>
+<button class="floating-btn floating-btn-top" id="backToTop" aria-label="Back to top">↑<span class="floating-btn-tooltip">Back to Top</span></button>
+</div>
+
+<div class="cookie-banner" id="cookieBanner">
+<p class="cookie-text">We use cookies to enhance your experience. By continuing to browse, you agree to our <a href="#" onclick="showCookies(event)">Cookie Policy</a>.</p>
+<button class="cookie-btn cookie-btn-accept" onclick="acceptCookies()">Accept</button>
+<button class="cookie-btn cookie-btn-decline" onclick="declineCookies()">Decline</button>
+</div>
+
+<div class="lightbox" id="lightbox">
+<button class="lightbox-close" onclick="closeLightbox()" aria-label="Close lightbox">✕</button>
+<img src="" alt="Lightbox image" id="lightboxImg">
+</div>
+
+<div class="modal-overlay" id="privacyModal">
+<div class="modal-content">
+<div class="modal-header"><h2 class="modal-title">Privacy Policy</h2><button class="modal-close" onclick="closeModal('privacyModal')">✕</button></div>
+<div class="legal-inner">
+<p><strong>Last Updated:</strong> June 2024</p>
+<h3>1. Introduction</h3><p>The Ocean Chinese Takeaway is committed to protecting your privacy. This Privacy Policy explains how we collect, use, and safeguard your personal information.</p>
+<h3>2. Information We Collect</h3><p>We may collect your name, address, contact details when placing an order, payment information, and website usage data.</p>
+<h3>3. How We Use Your Information</h3><p>We use your information to process orders, communicate with you, improve our services, and send promotional offers with your consent.</p>
+<h3>4. Data Security</h3><p>We implement appropriate security measures to protect your personal information.</p>
+<h3>5. Your Rights</h3><p>Under UK GDPR, you have the right to access, correct, or delete your personal data. Contact us at 01506 856056.</p>
+<h3>6. Contact Us</h3><p>For questions about this Privacy Policy, contact us at The Ocean, 10 W Main Street, Uphall, Broxburn, EH52 5DW.</p>
+</div>
+</div>
+</div>
+
+<div class="modal-overlay" id="cookieModal">
+<div class="modal-content">
+<div class="modal-header"><h2 class="modal-title">Cookie Policy</h2><button class="modal-close" onclick="closeModal('cookieModal')">✕</button></div>
+<div class="legal-inner">
+<p><strong>Last Updated:</strong> June 2024</p>
+<h3>1. What Are Cookies</h3><p>Cookies are small text files placed on your device when you visit our website. They help us provide a better experience.</p>
+<h3>2. How We Use Cookies</h3><p>We use essential cookies for website functionality, analytics cookies to understand visitor interactions, and preference cookies to remember your settings.</p>
+<h3>3. Managing Cookies</h3><p>You can control and manage cookies through your browser settings. Disabling certain cookies may affect functionality.</p>
+<h3>4. Third-Party Cookies</h3><p>We may use third-party services such as Google Analytics that set their own cookies.</p>
+<h3>5. Contact Us</h3><p>For questions about our Cookie Policy, contact us at 01506 856056.</p>
+</div>
+</div>
+</div>
+
+<div class="modal-overlay" id="termsModal">
+<div class="modal-content">
+<div class="modal-header"><h2 class="modal-title">Terms & Conditions</h2><button class="modal-close" onclick="closeModal('termsModal')">✕</button></div>
+<div class="legal-inner">
+<p><strong>Last Updated:</strong> June 2024</p>
+<h3>1. Acceptance of Terms</h3><p>By accessing and using this website, you accept and agree to be bound by these Terms and Conditions.</p>
+<h3>2. Orders and Payment</h3><p>All orders are subject to availability. Prices include VAT. Payment must be made at the time of ordering. We accept cash and card payments.</p>
+<h3>3. Delivery</h3><p>Delivery is available to designated areas only. Minimum order values apply. Delivery times are estimates and may vary.</p>
+<h3>4. Allergies and Dietary Requirements</h3><p>Please inform us of any allergies when ordering. Our kitchen handles allergens and we cannot guarantee complete absence of cross-contamination.</p>
+<h3>5. Cancellations and Refunds</h3><p>Orders cannot be cancelled once preparation has begun. Refunds are provided at our discretion for quality issues.</p>
+<h3>6. Intellectual Property</h3><p>All content on this website is the property of The Ocean Chinese Takeaway and is protected by copyright laws.</p>
+<h3>7. Governing Law</h3><p>These Terms are governed by the laws of Scotland, United Kingdom.</p>
+<h3>8. Contact Us</h3><p>For questions regarding these Terms, contact us at The Ocean, 10 W Main Street, Uphall, Broxburn, EH52 5DW or call 01506 856056.</p>
+</div>
+</div>
+</div>
+
+<script>
+// Loading Screen
+window.addEventListener('load', function() {
+setTimeout(function() {
+document.getElementById('loadingScreen').classList.add('hidden');
+}, 1800);
+});
+
+// Navigation Scroll Effect
+const navbar = document.getElementById('navbar');
+window.addEventListener('scroll', function() {
+if (window.scrollY > 50) { navbar.classList.add('scrolled'); } else { navbar.classList.remove('scrolled'); }
+});
+
+// Mobile Menu
+const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+const mobileNav = document.getElementById('mobileNav');
+const mobileNavOverlay = document.getElementById('mobileNavOverlay');
+function toggleMobileMenu() {
+mobileMenuBtn.classList.toggle('active');
+mobileNav.classList.toggle('open');
+mobileNavOverlay.classList.toggle('open');
+mobileMenuBtn.setAttribute('aria-expanded', mobileNav.classList.contains('open'));
+document.body.style.overflow = mobileNav.classList.contains('open') ? 'hidden' : '';
+}
+mobileMenuBtn.addEventListener('click', toggleMobileMenu);
+mobileNavOverlay.addEventListener('click', toggleMobileMenu);
+document.querySelectorAll('.mobile-nav-link').forEach(link => { link.addEventListener('click', toggleMobileMenu); });
+
+// Active Nav Link on Scroll
+const sections = document.querySelectorAll('section[id]');
+const navLinks = document.querySelectorAll('.nav-link');
+window.addEventListener('scroll', function() {
+let current = '';
+sections.forEach(section => {
+const sectionTop = section.offsetTop - 100;
+if (window.scrollY >= sectionTop) { current = section.getAttribute('id'); }
+});
+navLinks.forEach(link => {
+link.classList.remove('active');
+if (link.getAttribute('href') === '#' + current) { link.classList.add('active'); }
+});
+});
+
+// Scroll Reveal Animation
+const revealElements = document.querySelectorAll('.reveal');
+const revealObserver = new IntersectionObserver((entries) => {
+entries.forEach(entry => { if (entry.isIntersecting) { entry.target.classList.add('visible'); } });
+}, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+revealElements.forEach(el => revealObserver.observe(el));
+
+// Back to Top Button
+const backToTop = document.getElementById('backToTop');
+window.addEventListener('scroll', function() {
+if (window.scrollY > 500) { backToTop.classList.add('visible'); } else { backToTop.classList.remove('visible'); }
+});
+backToTop.addEventListener('click', function() { window.scrollTo({ top: 0, behavior: 'smooth' }); });
+
+// Dark Mode Toggle
+const themeToggle = document.getElementById('themeToggle');
+const themeIcon = document.getElementById('themeIcon');
+const body = document.body;
+const savedTheme = localStorage.getItem('theme');
+if (savedTheme) { body.setAttribute('data-theme', savedTheme); themeIcon.textContent = savedTheme === 'dark' ? '☀️' : '🌙'; }
+themeToggle.addEventListener('click', function() {
+const currentTheme = body.getAttribute('data-theme');
+const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
+body.setAttribute('data-theme', newTheme);
+localStorage.setItem('theme', newTheme);
+themeIcon.textContent = newTheme === 'dark' ? '☀️' : '🌙';
+});
+
+// Menu Filtering
+const menuCategoryBtns = document.querySelectorAll('.menu-category-btn');
+const menuItems = document.querySelectorAll('.menu-item');
+const menuSections = document.querySelectorAll('.menu-section');
+menuCategoryBtns.forEach(btn => {
+btn.addEventListener('click', function() {
+const category = this.getAttribute('data-category');
+menuCategoryBtns.forEach(b => b.classList.remove('active'));
+this.classList.add('active');
+if (category === 'all') {
+menuSections.forEach(section => { section.style.display = 'block'; });
+} else {
+menuSections.forEach(section => {
+const sectionCategory = section.getAttribute('data-category');
+section.style.display = sectionCategory === category ? 'block' : 'none';
+});
+}
+document.getElementById('menu').scrollIntoView({ behavior: 'smooth' });
+});
+});
+
+// Hours Status - Highlight Today
+function updateHoursStatus() {
+const days = ['sunday','monday','tuesday','wednesday','thursday','friday','saturday'];
+const today = days[new Date().getDay()];
+document.querySelectorAll('.hours-card').forEach(card => {
+if (card.getAttribute('data-day') === today) { card.classList.add('today'); }
+});
+}
+updateHoursStatus();
+
+// Cookie Banner
+const cookieBanner = document.getElementById('cookieBanner');
+if (!localStorage.getItem('cookieConsent')) {
+setTimeout(() => { cookieBanner.classList.add('show'); }, 3000);
+}
+function acceptCookies() { localStorage.setItem('cookieConsent', 'accepted'); cookieBanner.classList.remove('show'); }
+function declineCookies() { localStorage.setItem('cookieConsent', 'declined'); cookieBanner.classList.remove('show'); }
+
+// Legal Modals
+function showPrivacy(e) { e.preventDefault(); document.getElementById('privacyModal').classList.add('open'); document.body.style.overflow = 'hidden'; }
+function showCookies(e) { e.preventDefault(); document.getElementById('cookieModal').classList.add('open'); document.body.style.overflow = 'hidden'; }
+function showTerms(e) { e.preventDefault(); document.getElementById('termsModal').classList.add('open'); document.body.style.overflow = 'hidden'; }
+function closeModal(id) { document.getElementById(id).classList.remove('open'); document.body.style.overflow = ''; }
+['privacyModal','cookieModal','termsModal'].forEach(id => {
+document.getElementById(id).addEventListener('click', function(e) { if (e.target === this) { closeModal(id); } });
+});
+document.addEventListener('keydown', function(e) { if (e.key === 'Escape') { ['privacyModal','cookieModal','termsModal'].forEach(id => closeModal(id)); } });
+
+// Contact Form
+document.getElementById('contactForm').addEventListener('submit', function(e) {
+e.preventDefault();
+alert('Thank you for your message! We will get back to you as soon as possible.');
+this.reset();
+});
+
+// Newsletter Form
+document.getElementById('newsletterForm').addEventListener('submit', function(e) {
+e.preventDefault();
+alert('Thank you for subscribing to our newsletter!');
+this.reset();
+});
+
+// Lightbox
+const lightbox = document.getElementById('lightbox');
+const lightboxImg = document.getElementById('lightboxImg');
+document.querySelectorAll('.featured-card-img img, .about-image img').forEach(img => {
+img.style.cursor = 'pointer';
+img.addEventListener('click', function() {
+lightboxImg.src = this.src;
+lightbox.classList.add('open');
+document.body.style.overflow = 'hidden';
+});
+});
+function closeLightbox() { lightbox.classList.remove('open'); document.body.style.overflow = ''; }
+lightbox.addEventListener('click', function(e) { if (e.target === this) { closeLightbox(); } });
+document.addEventListener('keydown', function(e) { if (e.key === 'Escape') { closeLightbox(); } });
+
+// Smooth Scroll for Anchor Links
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+anchor.addEventListener('click', function(e) {
+const href = this.getAttribute('href');
+if (href !== '#') {
+const target = document.querySelector(href);
+if (target) { e.preventDefault(); target.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+}
+});
+});
+
+// Search Menu
+const menuSearchInput = document.querySelector('.menu-search-input');
+if (menuSearchInput) {
+menuSearchInput.addEventListener('input', function() {
+const searchTerm = this.value.toLowerCase();
+menuItems.forEach(item => {
+const name = item.querySelector('.menu-item-name').textContent.toLowerCase();
+const desc = item.querySelector('.menu-item-desc').textContent.toLowerCase();
+item.style.display = (name.includes(searchTerm) || desc.includes(searchTerm)) ? 'flex' : 'none';
+});
+if (searchTerm) { menuSections.forEach(section => section.style.display = 'block'); }
+});
+}
+
+// Console Message
+console.log('%c🌊 The Ocean Chinese Takeaway', 'font-size:24px;font-weight:bold;color:#C9A84C;');
+console.log('%cAuthentic Chinese cuisine in Uphall, Broxburn', 'font-size:14px;color:#7A7A6E;');
+console.log('%cCall us: 01506 856056', 'font-size:14px;color:#8B1A1A;font-weight:bold;');
+</script>
+</body>
+</html>
